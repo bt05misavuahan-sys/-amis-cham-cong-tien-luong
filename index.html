@@ -1,4 +1,4 @@
-<!doctype html><html lang="vi"><meta charset=utf-8><meta name="viewport" content="width=device-width, initial-scale=1"><title>MISA AMIS | Chấm công và tính lương</title>
+<!doctype html><html lang="vi"><meta charset=utf-8><meta name="viewport" content="width=device-width, initial-scale=1"><title>MISA AMIS | Khám phá giải pháp HRM</title>
 <style>@font-face {
   font-family: 'Be Vietnam Pro';
   font-style: normal;
@@ -58,29 +58,14 @@ p{color:#c2d5eb;max-width:510px;font-size:clamp(16px,1.35vw,20px)}
 @media(max-width:760px){
 nav{height:66px}#scene{min-height:calc(100svh - 66px);padding:24px 0 40px}
 .hero{display:flex;flex-direction:column;text-align:center}#sky{width:min(78vw,36svh);order:-1}h1{font-size:clamp(36px,9vw,54px);margin:10px 0}p{margin:12px auto}#explore{margin-top:10px}
-.cluster{grid-template-columns:1fr 1fr;max-width:450px;margin:20px auto 28px}.orb{max-width:185px;font-size:14px;gap:6px}.pair .orb{font-size:clamp(15px,4vw,21px);padding:5%}.orb em{font-size:11px}.actions button,nav a{padding:10px 13px;font-size:13px}}
-@media(max-height:560px) and (min-width:761px){.orb{max-width:170px}}
-</style>
-<main><nav><button id=home>MISA <b>AMIS</b></button><a download href="AMIS.pdf">Tải PDF ↓</a></nav>
-<div id=scene tabindex=-1></div></main>
-<style>
+}
 #zoom{position:fixed;inset:0;margin:0;padding:0;width:100%;height:100%;max-height:none;max-width:none;color:white;background:radial-gradient(ellipse at top,#103950,#041325 80%);overflow:hidden}
 #zoom[open]{display:grid;grid-template-rows:auto minmax(0,1fr) auto}
 .tools{display:flex;align-items:center;justify-content:space-between;padding:12px 3%;gap:6px}
 #num{font-variant-numeric:tabular-nums;color:#76f7dc;font-weight:600}
 #stage{display:grid;place-items:center;min-height:0;position:relative;padding:0 76px;touch-action:pan-y pinch-zoom}
-#big{position:absolute;width:calc(100% - 152px);height:100%;max-height:none;object-fit:contain;cursor:default;border-radius:0}
 .side{position:absolute;top:50%;transform:translateY(-50%);width:50px;height:50px;padding:0;background:#12384b;font:32px/1 Arial}
 #back{left:12px}#forward{right:12px}.side:hover{background:#65f5d3}
-#caption{padding:14px 6% 20px;text-align:center;max-height:31dvh;overflow:auto}
-#caption p{margin:5px auto 0;max-width:900px;font-size:15px}
-#progress{height:3px;background:#65f5d3;position:absolute;bottom:0;transition:width .25s}
-@media(max-width:700px){.tools button{padding:11px;font-size:13px}#num{font-size:13px}#big{width:100%}#stage{padding:0}.side{width:42px;height:42px}#caption{max-height:36dvh;text-align:left;padding:10px 18px 20px}}
-@media(max-aspect-ratio:1/1){#stage{margin-bottom:52px}.side{top:calc(100% + 26px)}#big{object-position:center bottom}}
-@media(max-height:510px) and (orientation:landscape){#caption{display:none}.tools{padding:4px 12px}.tools button{padding:7px 12px}#big{width:calc(100% - 124px)}}
-@media(prefers-reduced-motion:no-preference){.module[open] .items{animation:enter .28s ease-out}.item summary{transition:background .2s,padding .2s}.item summary:hover{background:#def6ef;padding-inline:10px}}
-</style>
-<style>
 #caption{display:block;max-height:40dvh;padding:10px 4% 17px;text-align:left;background:#07182bf5;border-top:1px solid #9ae6ff24}
 #topics{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin-bottom:12px}
 #topics button{padding:8px 16px;font-size:14px}
@@ -93,7 +78,6 @@ nav{height:66px}#scene{min-height:calc(100svh - 66px);padding:24px 0 40px}
 #topics i{font:600 11px "Be Vietnam Pro";border-radius:50%;width:25px;height:25px;display:grid;place-items:center;background:#81bbee29}
 #topics button[aria-pressed=true] i{background:#04274120}
 #detail:not([hidden]){position:absolute;inset:0 6%;overflow:auto;display:grid;grid-template-columns:36% minmax(0,1fr);align-items:center;gap:4%;padding:2% 3%;touch-action:pan-y pinch-zoom}
-#stage:has(#detail:not([hidden])) #big{display:none}
 #copy h2{font-size:clamp(26px,3vw,48px);margin:12px 0 22px}
 #copy p{font-size:clamp(15px,1.16vw,19px);margin:4px 0 18px;line-height:1.6}
 #copy small{color:#adc6e8;letter-spacing:1.1px}
@@ -115,19 +99,79 @@ nav{height:66px}#scene{min-height:calc(100svh - 66px);padding:24px 0 40px}
 #detail:not([hidden]){display:flex;flex-direction:column;gap:16px;inset:0;padding:10px 5% 24px}
 #copy{width:100%}#copy p{max-width:none}#visual{width:100%}#visual img{max-height:37dvh}
 #stage{margin-bottom:48px}.side{top:calc(100% + 24px)}#back{left:14px}#forward{right:14px}
-#stage:has(#detail:not([hidden])):after{content:'Cuộn xem chi tiết';position:absolute;top:calc(100% + 13px);font-size:12px;color:#acd0e0}
 }
-
-#spots{position:absolute;pointer-events:none}
-#spots button{pointer-events:auto;position:absolute;transform:translate(-50%,-50%);width:8.7%;aspect-ratio:1;padding:0;border:2px solid #6cffe3;box-shadow:0 0 16px #56ffcf99}
-#spots button:hover{background:#00e2b632;box-shadow:0 0 25px #74ffe7}
 @media(orientation:landscape) and (max-height:510px){#detail:not([hidden]){grid-template-columns:48% 1fr;padding:6px 1%;gap:2%}#copy p{font-size:13px;line-height:1.45;margin-bottom:6px}#copy h2{margin:2px 0}#visual{position:sticky;top:0;align-self:start}#visual img{max-height:43dvh}}
-</style><dialog id=zoom aria-label="Trình chiếu AMIS">
+nav a{font-size:13px}
+#scene{padding:28px 0 42px}
+#scene h2{margin:14px 0 12px}
+#scene>.intro{margin:0 auto;max-width:730px;font-size:16px}
+.cluster{display:flex;flex-wrap:wrap;justify-content:center;gap:clamp(18px,3vw,46px);width:100%;margin:40px 0}
+.cluster .orb{max-width:290px;width:28%;padding:2.5%;font-size:clamp(17px,1.65vw,24px);gap:13px}
+.cluster .orb svg{width:27%}
+.cluster .orb em{font-size:14px}
+.cluster .orb.coming{cursor:default;--c:125,163,196;color:#dbe6f3;scale:1;box-shadow:inset 0 0 19px #6985ae39}
+.coming em{color:#afc2d6}
+.cluster .orb:not(.coming) em{color:rgb(var(--c))}
+.rail{display:flex;justify-content:center;align-items:center;gap:12px;flex-wrap:wrap}
+.rail a,.rail button{font-size:14px;padding:10px 18px}
+.grid{width:100%;display:grid;gap:16px;grid-template-columns:repeat(3,minmax(0,1fr));margin:32px 0}
+.grid.dense{grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.tile{display:flex;align-items:center;text-align:left;gap:16px;border-radius:22px;padding:23px 18px;background:linear-gradient(110deg,rgba(var(--tone),.105),#0a1c35e6);border:1px solid rgba(var(--tone),.27);font-size:17px;line-height:1.42;min-height:118px;position:relative}
+.tile .lens{background:radial-gradient(circle at 35% 15%,rgba(var(--tone),.35),#0a1d35 68%,rgba(var(--tone),.44));width:62px;height:62px;flex:none;border-radius:50%;border:1px solid rgba(var(--tone),.56);display:grid;place-items:center}
+.lens svg{width:52%;fill:none;stroke:rgb(var(--tone));stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.tile em{display:block;color:#abc4df;font:400 13px 'Be Vietnam Pro';margin-top:6px}
+.dense .tile{min-height:94px;font-size:15px;padding:14px;gap:11px}
+.dense .lens{width:46px;height:46px}
+.tile:hover,.tile.current{border-color:rgb(var(--tone));background:rgba(var(--tone),.13);box-shadow:0 0 26px rgba(var(--tone),.13);scale:1.02}
+.tile.seen:before{content:'✓';position:absolute;top:4px;right:10px;color:#74f3dd;font-size:14px}
+#scene .sectionTag{color:rgb(var(--tone))}
+#detail{overscroll-behavior:contain}
+#copy h2{font-size:clamp(25px,2.8vw,42px);line-height:1.2;text-wrap:balance}
+#copy small{display:block;line-height:1.6}
+#copy p{line-height:1.6}
+#copy #context{margin:0 0 18px;color:#e9f4ff;border-left:2px solid #59d8c7;padding-left:12px;font-size:15px}
+#guide:hover{background:#65f5d3;color:#061932}
+#caption:has(#topics:empty){display:none}
+#progress{position:absolute;bottom:0;left:0;height:3px;background:#74f3dd;transition:width .28s}
+#visual span{font-size:12px}
+#visual img{max-height:52dvh}
+#zoom .side:hover{color:#021b2d}
+#stage:after{display:none}
+#num{font-size:14px;text-align:center}
+#caption{padding:12px 16px 16px}
+#home:hover{background:none}
+@media(max-width:1030px){
+.grid.dense{grid-template-columns:repeat(3,1fr)}
+.tile{font-size:16px;gap:11px;padding:16px 12px}.tile .lens{width:46px;height:46px}
+#detail:not([hidden]){grid-template-columns:42% minmax(0,1fr)}
+}
+@media(max-width:760px){
+nav a{padding:9px 10px;font-size:11px}#home{font-size:16px}
+#scene{padding:28px 0 32px}#scene>.intro{font-size:14px}
+.cluster{display:grid;grid-template-columns:1fr;max-width:440px;gap:16px;margin:25px 0}
+.cluster .orb{width:100%;max-width:none;aspect-ratio:auto;border-radius:64px;display:grid;grid-template-columns:60px 1fr;grid-template-rows:auto auto;text-align:left;padding:17px;gap:4px 12px;font-size:17px;background:linear-gradient(110deg,rgba(var(--c),.2),#0a203b)}
+.cluster .orb svg{grid-row:1/3;width:38px;justify-self:center}
+.cluster .orb em{font-size:13px}
+.grid,.grid.dense{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:22px 0}
+.grid .tile{display:flex;flex-direction:column;justify-content:center;text-align:center;font-size:14px;min-height:132px;gap:9px;padding:13px 8px;border-radius:20px}
+.tile em{font-size:12px}.rail{gap:6px}.rail a,.rail button{font-size:12px;padding:9px 12px}
+.tools button{padding:10px;font-size:12px}#num{font-size:12px}
+#copy #context{font-size:13px;margin-bottom:12px}
+#caption{padding:8px 6px 12px;max-height:28dvh}
+#copy h2{font-size:23px}#copy small{font-size:11px}
+}
+@media(max-height:560px){.tools{padding:5px 2%}.tools button{font-size:12px;padding:7px 12px}#caption{padding:6px 10px 9px}#copy #context{font-size:13px;margin-bottom:10px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+</style>
+<main><nav><button id=home>MISA <b>AMIS</b></button><a download href="AMIS.pdf">PDF Chấm công & Tiền lương ↓</a></nav>
+<div id=scene tabindex=-1></div></main>
+<dialog id=zoom aria-label="Trình chiếu AMIS">
 <div class=tools><button id=closeBtn autofocus>☷ Danh sách</button><span id=num aria-live=polite></span><button id=expand>⛶ Toàn màn hình</button></div>
-<div id=stage><img id=big alt="">
-<div id=spots></div><section id=detail hidden>
+<div id=stage>
+<section id=detail>
 <div id=copy><small id=crumb></small><h2 id=subject></h2>
-<b>Tính năng</b><p id=feature></p><b>Lợi ích cho doanh nghiệp</b><p id=value></p>
+<p id=context></p><b>Tính năng</b><p id=feature></p><b>Lợi ích cho doanh nghiệp</b><p id=value></p>
 <a id=guide target="_blank" rel="noopener noreferrer">Xem hướng dẫn HelpAMIS ↗</a></div>
 <button id=visual aria-label="Phóng to ảnh minh họa"><img id=example alt=""><span>Ảnh từ HelpAMIS　⤢ Phóng to</span></button>
 </section><button class=side id=back aria-label="Trang trước" title="Trang trước (←)">‹</button><button class=side id=forward aria-label="Trang tiếp theo" title="Trang tiếp theo (→)">›</button></div>
@@ -136,11 +180,646 @@ nav{height:66px}#scene{min-height:calc(100svh - 66px);padding:24px 0 40px}
 </div><div id=progress></div></dialog>
 <dialog id=light><button id=exitLight>Đóng ảnh ×</button><img alt=""></dialog>
 <script>
-const branches=[[["Tổng quan nhân sự", "Quản lý xem biểu đồ nghỉ, đi muộn, về sớm và làm thêm.", "Nhận ra thời điểm thiếu người để điều chỉnh lịch làm.", "https://helpamis.misa.vn/amis-cham-cong/kb/bieu-do-tong-quan/", "help/pic28_1.png"], ["Báo cáo chi tiết", "Tra cứu tình hình đi làm, nghỉ và công tác của nhân viên.", "Đối chiếu từng trường hợp trước khi chốt công.", "https://helpamis.misa.vn/amis-cham-cong/kb/bao-cao-chi-tiet/", "help/pic29_0.png"]], [["Thiết lập ca", "Khai báo khung giờ làm việc cho từng loại ca.", "Các bộ phận dùng chung quy ước khi tính giờ làm.", "https://helpamis.misa.vn/amis-cham-cong/kb/khai-bao-ca-lam-viec/", "help/pic16_0.png"], ["Xếp lịch", "Lập bảng phân ca chi tiết để gán ca cho từng nhân viên.", "Quản lý biết ai phụ trách từng khung giờ khi cần đổi ca.", "https://helpamis.misa.vn/amis-cham-cong/kb/khai-bao-ca-lam-viec-tren-amis-cham-cong/", "help/pic17_3.png"], ["Đăng ký ca", "Nhân viên đăng ký ca theo quy trình doanh nghiệp thiết lập.", "Quản lý có căn cứ sắp lịch theo khả năng tham gia của nhân viên.", "https://helpamis.misa.vn/amis-cham-cong/kb/dang-ky-ca/", "help/pic36_5.gif"]], [["Máy chấm công", "Nhân sự kết nối máy chấm công, đồng bộ danh mục nhân viên và lấy dữ liệu giờ vào ra từ thiết bị về AMIS Chấm công.", "Giảm thao tác nhập lại dữ liệu từ máy tại nơi làm việc.", "https://helpamis.misa.vn/amis-cham-cong/kb/ket-noi-voi-may-cham-cong/", "help/pic9_6.png"], ["GPS", "Nhân sự khai báo địa điểm, bán kính cho phép và nhóm áp dụng. Khi nhân viên chấm công bằng điện thoại, ứng dụng đối chiếu vị trí với khu vực đã thiết lập.", "Quản lý có căn cứ kiểm tra lượt chấm công tại từng cửa hàng hoặc công trường mà không cần đặt máy ở mỗi điểm.", "https://helpamis.misa.vn/amis-cham-cong/kb/cham-cong-xac-thuc-bang-dinh-vi-gps/", "help/pic33_5.png"], ["Wi-Fi", "Nhân sự khai báo mạng Wi-Fi của từng đơn vị. Nhân viên kết nối điện thoại với mạng đã đăng ký và chấm công trên ứng dụng MISA AMIS.", "Nhân viên có thể ghi nhận giờ vào ra ngay tại văn phòng, giúp giảm tình trạng xếp hàng trước máy chấm công vào đầu ca.", "https://helpamis.misa.vn/amis-cham-cong/kb/cham-cong-bang-ket-noi-wifi/", "help/pic35_5.gif"], ["Khuôn mặt", "Nhân viên thiết lập ảnh nhận diện trên điện thoại trước ca hoặc trong lần chấm công đầu tiên. Ứng dụng dùng ảnh này để xác thực khuôn mặt khi chấm công.", "Doanh nghiệp có thêm căn cứ xác minh người thực hiện lượt chấm công.", "https://helpamis.misa.vn/amis-cham-cong/kb/huong-dan-nhan-vien-misa-cham-cong-tu-xa-bang-nhan-dien-khuon-mat/", "help/pic34_6.gif"], ["Chấm công hộ", "Khi được cấp quyền, quản lý có thể ghi nhận công cho nhân viên bằng cách quét khuôn mặt hoặc mã QR.", "Đội làm việc tập trung vẫn có thể ghi nhận công khi nhân viên không có thiết bị riêng.", "https://helpamis.misa.vn/amis-cham-cong/kb/quan-ly-cham-cong-ho-nhan-vien/", "help/pic11_4.png"]], [["Giờ vào ra", "Xem dữ liệu chấm công đồng bộ từ các nguồn và kiểm tra bản ghi cần sửa.", "Phát hiện sai lệch từ dữ liệu gốc trước khi tổng hợp.", "https://helpamis.misa.vn/amis-cham-cong/kb/theo-doi-du-lieu-cham-cong/", "help/pic22_1.png"], ["Bảng công ngày", "Theo dõi ngày làm, ngày nghỉ và thời gian đi muộn, về sớm của từng người trên bảng công chi tiết.", "Nhân sự có thể giải thích cách tính công cho từng ngày cụ thể.", "https://helpamis.misa.vn/amis-cham-cong/kb/bang-cham-cong-chi-tiet-lam-them-gio/", "help/pic20_5.png"]], [["Nghỉ phép", "Theo dõi số phép đã sử dụng theo chu kỳ nghỉ phép của đơn vị.", "Quản lý có căn cứ cân nhắc đơn nghỉ và bố trí người thay thế.", "https://helpamis.misa.vn/amis-cham-cong/kb/bang-tong-hop-nghi-phep/", "help/pic25_3.png"], ["Làm thêm", "Thiết lập quy định dùng để tính thời gian làm thêm của nhân viên.", "Áp dụng nhất quán cách ghi nhận giờ tăng ca khi chốt công.", "https://helpamis.misa.vn/amis-cham-cong/kb/thiet-lap-quy-dinh-lam-them-tren-amis-cham-cong/", "help/pic12_0.png"], ["Đi muộn, về sớm", "Thiết lập quy định ghi nhận thời gian đi muộn và về sớm.", "Giảm tranh luận khi đối chiếu giờ thực tế với ca đã phân.", "https://helpamis.misa.vn/amis-cham-cong/kb/quy-dinh-di-muon-ve-som/", "help/pic14_2.png"]], [["Luồng duyệt", "Tùy chỉnh thông tin cần khai và quy trình phê duyệt cho từng loại đơn.", "Làm rõ trách nhiệm của từng cấp duyệt.", "https://helpamis.misa.vn/amis-cham-cong/kb/quy-dinh-lam-don/", "help/pic23_4.png"], ["Duyệt nghỉ phép", "Quản lý xem và xử lý đơn xin nghỉ trên web hoặc điện thoại.", "Bộ phận có thể chủ động sắp xếp người thay ca khi quản lý đi công tác.", "https://helpamis.misa.vn/amis-cham-cong/kb/quan-ly-duyet-don-xin-nghi-cua-nhan-vien/", "help/pic41_1.jpeg"]], [["Chốt bảng công", "Tổng hợp công tháng, gửi nhân viên xác nhận rồi chuyển dữ liệu sang tính lương.", "Giảm việc nhập lại số công giữa hai bộ phận.", "https://helpamis.misa.vn/amis-cham-cong/kb/tinh-nang-cham-cong-tong-hop/", "help/pic21_3.png"], ["Xử lý sai lệch", "Nhân viên xác nhận bảng công hoặc gửi thắc mắc khi phát hiện sai sót.", "Nhân sự có cơ hội xử lý chênh lệch trước kỳ lương.", "https://helpamis.misa.vn/amis-cham-cong/kb/xac-nhan-cong/", "help/pic39_0.jpeg"]], [["Lịch phân ca", "Quản lý xem lịch làm việc trên bảng phân ca tổng hợp.", "Dễ rà soát nhân sự theo ca khi lịch thay đổi.", "https://helpamis.misa.vn/amis-cham-cong/kb/bang-phan-ca-tong-hop/", "help/pic18_1.png"], ["Lịch sử chấm công", "Nhân viên tra cứu các lượt chấm công đã ghi nhận.", "Nhân viên có thể tự kiểm tra giờ vào ra trước khi liên hệ nhân sự.", "https://helpamis.misa.vn/amis-cham-cong/kb/nhan-vien-theo-doi-lich-su-cham-cong-quan-ly-phe-duyet-cham-cong-dinh-vi-gps-wi-fi/", "help/pic40_0.png"], ["Xác nhận công", "Nhân viên phản hồi trực tiếp trên bảng công được gửi xác nhận.", "Bộ phận nhân sự dễ xác định kỳ công cần kiểm tra.", "https://helpamis.misa.vn/amis-cham-cong/kb/xac-nhan-cong/", "help/pic39_0.jpeg"]], [["Lập bảng lương", "Lập và quản lý bảng lương theo kỳ tính lương.", "Nhân sự có một nơi để kiểm tra kết quả trước khi chi trả.", "https://helpamis.misa.vn/amis-tien-luong/kb/lap-bang-luong/", "help/pic61_0.png"], ["Chi trả", "Lập bảng chi trả cho nhân viên dựa trên dữ liệu lương.", "Kế toán có căn cứ đối chiếu số tiền cần thanh toán.", "https://helpamis.misa.vn/amis-tien-luong/kb/lap-bang-chi-tra/", "help/pic67_3.png"]], [["Công thức", "Khai báo giá trị thành phần lương bằng số hoặc công thức và kiểm tra quy tắc tính.", "Nhân sự có thể giải thích nguồn gốc từng khoản trên bảng lương.", "https://helpamis.misa.vn/amis-tien-luong/kb/quan-ly-khoan-muc-luong/", "help/pic53_3.png"], ["Thu nhập bổ sung", "Ghi nhận khoản thu nhập phát sinh ngoài lương và phụ cấp cố định.", "Hạn chế bỏ sót khoản phải trả khi tổng hợp lương.", "https://helpamis.misa.vn/amis-tien-luong/kb/thu-nhap-khac/", "help/pic59_3.png"], ["Khấu trừ khác", "Khai báo riêng khoản khấu trừ phát sinh theo nhân viên.", "Dễ đối chiếu lý do chênh lệch giữa thu nhập và số thực nhận.", "https://helpamis.misa.vn/amis-tien-luong/kb/khau-tru-khac/", "help/pic60_2.png"]], [["Mẫu theo vị trí", "Thiết lập mẫu bảng lương theo đơn vị và vị trí công việc.", "Bộ phận kinh doanh và khối văn phòng có thể dùng mẫu phù hợp với chính sách riêng.", "https://helpamis.misa.vn/amis-tien-luong/kb/mau-bang-luong/", "help/pic54_4.png"], ["Thành phần lương", "Quản lý danh mục các khoản tính lương để đưa vào mẫu.", "Các đơn vị dùng chung định nghĩa cho cùng một khoản thu nhập.", "https://helpamis.misa.vn/amis-tien-luong/kb/quan-ly-khoan-muc-luong/", "help/pic53_0.png"]], [["Theo thời gian", "Lấy bảng công tổng hợp làm dữ liệu tính lương theo công.", "Giảm thao tác nhập ngày công của từng nhân viên.", "https://helpamis.misa.vn/amis-tien-luong/kb/cham-cong/", "help/pic55_0.png"], ["Doanh số", "Lập bảng tổng hợp doanh số để làm căn cứ tính lương.", "Quản lý có thể đối chiếu thu nhập với kết quả bán hàng.", "https://helpamis.misa.vn/amis-tien-luong/kb/doanh-so/", "help/pic56_1.png"], ["KPI", "Lập bảng tổng hợp kết quả KPI phục vụ tính lương.", "Nhân sự có dữ liệu để giải thích khoản thu nhập theo hiệu suất.", "https://helpamis.misa.vn/amis-tien-luong/kb/kpi/", "help/pic57_1.png"], ["Sản phẩm", "Khai báo dữ liệu sản phẩm làm căn cứ tính lương.", "Bộ phận sản xuất có thể đối chiếu tiền lương với sản lượng.", "https://helpamis.misa.vn/amis-tien-luong/kb/san-pham/", "help/pic58_0.png"]], [["Tính lương kỳ", "Lập bảng lương theo mẫu và dữ liệu của kỳ để tính các khoản cho từng nhân viên.", "Giảm thao tác tính lại từng dòng trên bảng tính riêng.", "https://helpamis.misa.vn/amis-tien-luong/kb/lap-bang-luong/", "help/pic61_3.png"], ["Thuế tạm tính", "Tạo bảng tổng hợp thuế tạm tính và rà soát giá trị theo nhân viên.", "Kế toán có thêm bước đối chiếu số thuế trong kỳ.", "https://helpamis.misa.vn/amis-tien-luong/kb/tong-hop-thue-tam-tinh/", "help/pic65_2.png"], ["Tổng hợp lương", "Gộp dữ liệu từ các bảng lương vào bảng tổng hợp.", "Lãnh đạo có thể xem tổng chi phí thay vì cộng từng bảng riêng.", "https://helpamis.misa.vn/amis-tien-luong/kb/tong-hop-luong/", "help/pic63_3.png"]], [["AMIS Chấm công", "Lấy dữ liệu bảng công tổng hợp từ AMIS Chấm công vào AMIS Tiền lương.", "Hai bộ phận có thể đối chiếu trên cùng nguồn dữ liệu ngày công.", "https://helpamis.misa.vn/amis-tien-luong/kb/cham-cong/", "help/pic55_1.gif"], ["AMIS Kế toán", "Phân bổ chi phí lương theo bộ phận để phục vụ hạch toán trên AMIS Kế toán.", "Doanh nghiệp xác định chi phí nhân sự của từng đơn vị.", "https://helpamis.misa.vn/amis-tien-luong/kb/phan-bo-luong/", "help/pic64_5.png"]], [["Xem phiếu lương", "Nhân viên kiểm tra phiếu lương trên web hoặc ứng dụng MISA AMIS.", "Nhân viên chủ động kiểm tra các khoản trong kỳ trước khi hỏi nhân sự.", "https://helpamis.misa.vn/amis-tien-luong/kb/xem-phieu-luong/", "help/pic77_1.gif"], ["Lịch sử thu nhập", "Tra cứu thống kê lương, thu nhập và công nợ trên AMIS Nhân viên.", "Giảm yêu cầu gửi lại số liệu của các kỳ trước.", "https://helpamis.misa.vn/amis-tien-luong/kb/theo-doi-thong-ke-luong/", "help/pic78_0.gif"]], [["Ngân sách", "Theo dõi biểu đồ thực hiện ngân sách lương theo thời gian.", "Lãnh đạo có thể nhận diện chênh lệch với kế hoạch để rà soát chi phí.", "https://helpamis.misa.vn/amis-tien-luong/kb/bieu-do-tong-quan-2/", "help/pic70_5.png"], ["Cơ cấu thu nhập", "Phân tích cơ cấu thu nhập, biến động lương và tổng chi phí lương.", "Hỗ trợ đánh giá tác động của chính sách đãi ngộ đến quỹ lương.", "https://helpamis.misa.vn/amis-tien-luong/kb/bao-cao-chi-tiet-2/", "help/pic71_2.png"]]];
-const data=[["Từ lịch làm đến bảng công", "Quản lý phân ca và duyệt đơn. Nhân viên kiểm tra giờ làm trước khi bộ phận nhân sự chuyển bảng công sang tính lương."], ["Linh hoạt khi thay đổi lịch", "Quản lý xếp ca cố định hoặc luân phiên. Khi cần đổi ca, nhân viên gửi đề xuất ngay trên điện thoại."], ["Ghi nhận giờ làm tại nhiều địa điểm", "Doanh nghiệp có thể kết nối máy chấm công hoặc cho nhân viên dùng điện thoại để chấm công qua Wi-Fi, GPS hay nhận diện khuôn mặt."], ["Đối chiếu giờ làm mỗi ngày", "Phần mềm lấy dữ liệu từ máy hoặc ứng dụng chấm công và tính công cho từng nhân viên theo quy định của doanh nghiệp."], ["Theo dõi thời gian làm thêm và nghỉ phép", "Bộ phận nhân sự xem chi tiết thời gian nghỉ, đi muộn, về sớm và làm thêm trên bảng công. Quản lý có thể xem báo cáo theo nhân viên."], ["Phê duyệt theo từng cấp", "Doanh nghiệp thiết lập các bước duyệt đơn. Người quản lý có thể xem và xử lý yêu cầu trên điện thoại."], ["Chuyển bảng công sang kỳ lương", "AMIS Chấm công tự động tổng hợp công. Bộ phận nhân sự chuyển kết quả sang AMIS Tiền lương để tính lương theo kỳ."], ["Nhân viên tự kiểm tra ngày công", "Nhân viên xem lịch phân ca và kết quả chấm công hằng ngày. Khi phát hiện sai lệch, họ có thể gửi yêu cầu cập nhật."], ["Từ công thức đến phiếu lương", "Bộ phận nhân sự thiết lập công thức và mẫu bảng lương. Nhân viên xem thu nhập của mình, còn lãnh đạo theo dõi chi phí qua báo cáo."], ["Áp dụng quy tắc của doanh nghiệp", "Bộ phận nhân sự dùng các hàm quen thuộc như SUM, IF và ROUND để thiết lập cách tính từng khoản thu nhập."], ["Tái sử dụng mẫu cho các kỳ sau", "Bộ phận nhân sự thiết lập mẫu theo đơn vị hoặc nhân viên, sau đó dùng lại khi lập bảng lương cho kỳ tiếp theo."], ["Chọn cách tính theo vị trí", "Doanh nghiệp có thể tính lương theo thời gian, sản phẩm, doanh số, KPI hoặc ngạch bậc."], ["Tự động tính các khoản trong kỳ", "Phần mềm áp dụng công thức đã thiết lập cho bảng lương hằng tháng, bao gồm các khoản thuế thu nhập cá nhân và bảo hiểm."], ["Kết nối nhân sự và kế toán", "AMIS Tiền lương kết nối với các ứng dụng nhân sự, chấm công, kế toán và thuế thu nhập cá nhân để hỗ trợ tính lương và phân bổ chi phí."], ["Xác nhận lương ngay trên điện thoại", "Nhân viên xem phiếu lương trên web hoặc điện thoại, xác nhận hoặc gửi thắc mắc và theo dõi thu nhập qua các kỳ."], ["Theo dõi chi phí lương", "Ban lãnh đạo có thể xem báo cáo chi phí lương theo thời gian và cơ cấu thu nhập để đánh giá chính sách đãi ngộ."]];
-const $=q=>document.querySelector(q),scene=$('#scene'),modal=$('#zoom'),big=$('#big'),stage=$('#stage'),expand=$('#expand'),seen=new Set();
-let n=0,start,frame,level=-1;
-const motion=()=>!matchMedia('(prefers-reduced-motion: reduce)').matches;
+const catalog=[
+ [
+  [
+   "Quản lý hồ sơ nhân sự",
+   [
+    [
+     "Khai báo hồ sơ",
+     "Tạo hồ sơ từng nhân viên, tiếp nhận ứng viên trúng tuyển hoặc nhập nhiều hồ sơ cùng lúc.",
+     "Bộ phận nhân sự có thể chọn cách tiếp nhận phù hợp với từng đợt tuyển dụng.",
+     "https://helpamis.misa.vn/amis-thong-tin-nhan-su/kb/khai-bao-ho-so/",
+     "help/pic107_0.png"
+    ],
+    [
+     "Tra cứu hồ sơ",
+     "Tìm nhân viên trong danh sách, xem chi tiết và cập nhật hồ sơ khi thông tin thay đổi.",
+     "Người phụ trách có thể đối chiếu dữ liệu của từng người trước khi làm thủ tục.",
+     "https://helpamis.misa.vn/amis-thong-tin-nhan-su/kb/quan-ly-danh-sach-ho-so/",
+     "help/pic109_0.png"
+    ],
+    [
+     "Nhân viên cập nhật",
+     "Nhân viên tra cứu và cập nhật thông tin cá nhân của mình trên AMIS Nhân viên.",
+     "Nhân sự giảm thời gian thu thập lại thông tin khi có thay đổi.",
+     "https://helpamis.misa.vn/amis-thong-tin-nhan-su/kb/theo-doi-va-cap-nhat-ho-so-nhan-vien/",
+     "help/pic103_0.png"
+    ]
+   ]
+  ],
+  [
+   "Quản lý hợp đồng",
+   [
+    [
+     "Khai báo hợp đồng",
+     "Tạo từng hợp đồng, thêm hàng loạt, nhập từ tệp hoặc nhân bản từ hợp đồng đã có.",
+     "Giảm công việc nhập liệu khi nhiều nhân viên ký cùng loại hợp đồng.",
+     "https://helpamis.misa.vn/amis-thong-tin-nhan-su/kb/khai-bao-hop-dong/",
+     "help/pic113_0.png"
+    ],
+    [
+     "Theo dõi hợp đồng",
+     "Tìm hợp đồng trên danh sách và mở thông tin chi tiết của từng bản ghi.",
+     "Bộ phận nhân sự có thể tra cứu các thỏa thuận khi cần đối chiếu.",
+     "https://helpamis.misa.vn/amis-thong-tin-nhan-su/kb/quan-ly-hop-dong/",
+     "help/pic114_0.png"
+    ],
+    [
+     "Phụ lục",
+     "Tạo phụ lục riêng lẻ, lập cho nhiều hợp đồng hoặc nhập khẩu phụ lục.",
+     "Nhân sự có thể xử lý cùng một thay đổi cho nhiều người trong một đợt.",
+     "https://helpamis.misa.vn/amis-thong-tin-nhan-su/kb/tao-phu-luc-hop-dong/",
+     "help/pic115_0.png"
+    ],
+    [
+     "Chấm dứt hợp đồng",
+     "Ghi nhận việc chấm dứt hợp đồng cho từng nhân viên hoặc theo danh sách.",
+     "Doanh nghiệp có thể rà soát các trường hợp kết thúc hợp đồng theo đợt.",
+     "https://helpamis.misa.vn/amis-thong-tin-nhan-su/kb/cham-dut-hop-dong/",
+     "help/pic116_0.png"
+    ]
+   ]
+  ],
+  [
+   "Bổ nhiệm",
+   [
+    [
+     "Quyết định bổ nhiệm",
+     "Khai báo thủ tục bổ nhiệm, thiết lập thời hạn và nhắc việc khi sắp đến hạn.",
+     "Quản lý có thời gian xem xét việc gia hạn hoặc bố trí người tiếp nhận vị trí.",
+     "https://helpamis.misa.vn/amis-thong-tin-nhan-su/kb/bo-nhiem/",
+     "help/pic89_1.png"
+    ]
+   ]
+  ],
+  [
+   "Miễn nhiệm",
+   [
+    [
+     "Thủ tục miễn nhiệm",
+     "Nhập từng trường hợp hoặc nhập khẩu danh sách miễn nhiệm. Nhân sự theo dõi các thủ tục đã tạo và lập đề xuất khi cần.",
+     "Dễ đối chiếu thay đổi chức vụ theo từng nhân viên.",
+     "https://helpamis.misa.vn/amis-thong-tin-nhan-su/kb/mien-nhiem/",
+     "help/pic90_1.png"
+    ]
+   ]
+  ],
+  [
+   "Nghỉ việc",
+   [
+    [
+     "Thủ tục nghỉ việc",
+     "Tạo hồ sơ nghỉ việc riêng lẻ hoặc nhập theo danh sách, sau đó theo dõi các trường hợp đã ghi nhận.",
+     "Bộ phận nhân sự có cơ sở cập nhật biến động nhân viên và phối hợp bàn giao.",
+     "https://helpamis.misa.vn/amis-thong-tin-nhan-su/kb/nghi-viec/",
+     "help/pic91_0.png"
+    ]
+   ]
+  ],
+  [
+   "Thuyên chuyển",
+   [
+    [
+     "Điều chuyển nhân viên",
+     "Lập thủ tục thuyên chuyển từng người hoặc nhập danh sách để quản lý các đợt thay đổi vị trí và đơn vị công tác.",
+     "Đơn vị chuyển đi và đơn vị tiếp nhận có cùng căn cứ để rà soát nhân sự.",
+     "https://helpamis.misa.vn/amis-thong-tin-nhan-su/kb/thuyen-chuyen/",
+     "help/pic92_0.png"
+    ]
+   ]
+  ],
+  [
+   "Khen thưởng",
+   [
+    [
+     "Đợt khen thưởng",
+     "Thêm mới hoặc nhập khẩu các đợt khen thưởng, theo dõi danh sách và lập đề xuất khen thưởng.",
+     "Quản lý có thể tra cứu các lần ghi nhận thành tích của nhân viên.",
+     "https://helpamis.misa.vn/amis-thong-tin-nhan-su/kb/khen-thuong/",
+     "help/pic93_0.png"
+    ]
+   ]
+  ],
+  [
+   "Kỷ luật và sự cố",
+   [
+    [
+     "Ghi nhận sự cố",
+     "Nhập từng trường hợp kỷ luật hoặc sự cố, nhập khẩu nhiều bản ghi và quản lý danh sách đã lập.",
+     "Người phụ trách dễ tìm lại thông tin của từng vụ việc khi cần kiểm tra.",
+     "https://helpamis.misa.vn/amis-thong-tin-nhan-su/kb/ky-luat-su-co/",
+     "help/pic94_0.png"
+    ]
+   ]
+  ],
+  [
+   "Phúc lợi",
+   [
+    [
+     "Chương trình phúc lợi",
+     "Khai báo chương trình phúc lợi và quản lý danh sách nhân viên tham gia theo từng chương trình.",
+     "Bộ phận nhân sự có căn cứ dự trù số người và nguồn lực tổ chức.",
+     "https://helpamis.misa.vn/amis-thong-tin-nhan-su/kb/quan-ly-phuc-loi/",
+     "help/pic95_1.png"
+    ],
+    [
+     "Đăng ký tham gia",
+     "Nhân viên nhận yêu cầu đăng ký và chủ động chọn tham gia hoặc từ chối chương trình.",
+     "Ban tổ chức nắm được nhu cầu thực tế trước khi chốt danh sách.",
+     "https://helpamis.misa.vn/amis-thong-tin-nhan-su/kb/dang-ky-tham-gia-chuong-trinh-phuc-loi/",
+     "help/pic104_0.png"
+    ]
+   ]
+  ],
+  [
+   "Quy hoạch",
+   [
+    [
+     "Kỳ quy hoạch",
+     "Tạo hoặc nhập kỳ quy hoạch và quản lý danh sách nhân viên thuộc từng đợt.",
+     "Lãnh đạo có thể rà soát nhân sự dự kiến cho từng giai đoạn phát triển.",
+     "https://helpamis.misa.vn/amis-thong-tin-nhan-su/kb/quy-hoach/",
+     "help/pic96_0.png"
+    ]
+   ]
+  ],
+  [
+   "Đồng phục",
+   [
+    [
+     "Đăng ký và cấp phát",
+     "Lập danh mục đồng phục, đặt định mức và tổ chức từng đợt đăng ký, cấp phát cho nhân viên.",
+     "Nhân sự có thể đối chiếu nhu cầu với định mức trước khi đặt hàng.",
+     "https://helpamis.misa.vn/amis-thong-tin-nhan-su/kb/dang-ky-cap-phat-dong-phuc/",
+     "help/pic97_4.png"
+    ]
+   ]
+  ],
+  [
+   "Báo cáo thống kê",
+   [
+    [
+     "Cơ cấu nhân sự",
+     "Xem biểu đồ tổng quan và phân tích cơ cấu nhân viên theo các tiêu chí trên báo cáo nhân sự.",
+     "Lãnh đạo có thêm căn cứ để cân nhắc tuyển dụng và phân bổ nhân lực.",
+     "https://helpamis.misa.vn/amis-thong-tin-nhan-su/kb/bao-cao-thong-ke/",
+     "help/pic98_2.png"
+    ],
+    [
+     "Tự tạo báo cáo",
+     "Chọn dữ liệu, loại báo cáo và tham số. Thêm biểu đồ và đưa lên màn hình tổng quan.",
+     "Người quản lý có thể theo dõi riêng các chỉ tiêu phù hợp với đơn vị mình.",
+     "https://helpamis.misa.vn/amis-thong-tin-nhan-su/kb/tao-bao-cao/",
+     "help/pic105_0.png"
+    ]
+   ]
+  ],
+  [
+   "Hội nhập",
+   [
+    [
+     "Hội nhập nhân viên mới",
+     "Nhân sự thiết lập quy trình hội nhập, triển khai cho người mới và theo dõi tiến độ thực hiện.",
+     "Các bộ phận biết những việc còn thiếu trong giai đoạn tiếp nhận nhân viên.",
+     "https://helpamis.misa.vn/amis-thong-tin-nhan-su/kb/quan-ly-trien-khai-cong-tac-hoi-nhap-nhan-vien-moi/",
+     "help/pic99_3.png"
+    ]
+   ]
+  ],
+  [
+   "Kế cận",
+   [
+    [
+     "Kế hoạch kế cận",
+     "Xác định vị trí và phòng ban cần nhân sự kế cận, sau đó lập kế hoạch cho từng vị trí.",
+     "Doanh nghiệp nhận ra những vị trí cần chuẩn bị người thay thế.",
+     "https://helpamis.misa.vn/amis-thong-tin-nhan-su/kb/quan-ly-doi-ngu-nhan-su-ke-can/",
+     "help/pic100_0.png"
+    ]
+   ]
+  ],
+  [
+   "Kho tiềm năng",
+   [
+    [
+     "Ma trận 9 ô",
+     "Dùng ma trận 9 ô và các nhóm tiềm năng để đánh giá, phân loại nhân viên.",
+     "Quản lý có căn cứ lựa chọn người cần bồi dưỡng và phát triển cho vị trí mới.",
+     "https://helpamis.misa.vn/amis-thong-tin-nhan-su/kb/kho-tiem-nang/",
+     "help/pic101_3.png"
+    ]
+   ]
+  ],
+  [
+   "Đề xuất",
+   [
+    [
+     "Gửi duyệt đề xuất",
+     "Kết nối với AMIS Quy trình để tạo và gửi duyệt đề xuất như tiếp nhận chính thức hoặc ký hợp đồng mới.",
+     "Nhân sự có thể theo dõi việc phê duyệt trước khi thực hiện thủ tục.",
+     "https://helpamis.misa.vn/amis-thong-tin-nhan-su/kb/tao-de-xuat-mot-so-thu-tuc-nhan-su/",
+     "help/pic102_4.png"
+    ]
+   ]
+  ]
+ ],
+ [
+  [
+   "Đa dạng hình thức chấm công",
+   [
+    [
+     "Kết nối máy chấm công",
+     "Nhân sự kết nối máy chấm công, đồng bộ danh mục nhân viên và lấy dữ liệu giờ vào ra từ thiết bị về AMIS Chấm công.",
+     "Giảm thao tác nhập lại dữ liệu từ máy tại nơi làm việc.",
+     "https://helpamis.misa.vn/amis-cham-cong/kb/ket-noi-voi-may-cham-cong/",
+     "help/pic9_6.png"
+    ],
+    [
+     "Nhận diện khuôn mặt",
+     "Nhân viên thiết lập ảnh nhận diện trên điện thoại trước ca hoặc trong lần chấm công đầu tiên. Ứng dụng dùng ảnh này để xác thực khuôn mặt khi chấm công.",
+     "Doanh nghiệp có thêm căn cứ xác minh người thực hiện lượt chấm công.",
+     "https://helpamis.misa.vn/amis-cham-cong/kb/huong-dan-nhan-vien-misa-cham-cong-tu-xa-bang-nhan-dien-khuon-mat/",
+     "help/pic34_6.gif"
+    ],
+    [
+     "Định vị GPS",
+     "Nhân sự khai báo địa điểm, bán kính cho phép và nhóm áp dụng. Khi nhân viên chấm công bằng điện thoại, ứng dụng đối chiếu vị trí với khu vực đã thiết lập.",
+     "Quản lý có căn cứ kiểm tra lượt chấm công tại từng cửa hàng hoặc công trường mà không cần đặt máy ở mỗi điểm.",
+     "https://helpamis.misa.vn/amis-cham-cong/kb/cham-cong-xac-thuc-bang-dinh-vi-gps/",
+     "help/pic33_5.png"
+    ],
+    [
+     "Kết nối Wi-Fi",
+     "Nhân sự khai báo mạng Wi-Fi của từng đơn vị. Nhân viên kết nối điện thoại với mạng đã đăng ký và chấm công trên ứng dụng MISA AMIS.",
+     "Nhân viên có thể ghi nhận giờ vào ra ngay tại văn phòng, giúp giảm tình trạng xếp hàng trước máy chấm công vào đầu ca.",
+     "https://helpamis.misa.vn/amis-cham-cong/kb/cham-cong-bang-ket-noi-wifi/",
+     "help/pic35_5.gif"
+    ],
+    [
+     "Chấm công hộ",
+     "Khi được cấp quyền, quản lý có thể ghi nhận công cho nhân viên bằng cách quét khuôn mặt hoặc mã QR.",
+     "Đội làm việc tập trung vẫn có thể ghi nhận công khi nhân viên không có thiết bị riêng.",
+     "https://helpamis.misa.vn/amis-cham-cong/kb/quan-ly-cham-cong-ho-nhan-vien/",
+     "help/pic11_4.png"
+    ]
+   ]
+  ],
+  [
+   "Quản lý thời gian",
+   [
+    [
+     "Làm thêm",
+     "Thiết lập quy định dùng để tính thời gian làm thêm của nhân viên.",
+     "Áp dụng nhất quán cách ghi nhận giờ tăng ca khi chốt công.",
+     "https://helpamis.misa.vn/amis-cham-cong/kb/thiet-lap-quy-dinh-lam-them-tren-amis-cham-cong/",
+     "help/pic12_0.png"
+    ],
+    [
+     "Quy định nghỉ",
+     "Thiết lập loại nghỉ, ngày nghỉ trong tuần và lịch nghỉ lễ để làm căn cứ ghi nhận công.",
+     "Các đơn vị có thể áp dụng lịch nghỉ thống nhất khi tính công và giờ làm thêm.",
+     "https://helpamis.misa.vn/amis-cham-cong/kb/quy-dinh-nghi-tren-amis-cham-cong/",
+     "help/pic13_0.png"
+    ],
+    [
+     "Đi muộn, về sớm",
+     "Thiết lập quy định ghi nhận thời gian đi muộn và về sớm.",
+     "Giảm tranh luận khi đối chiếu giờ thực tế với ca đã phân.",
+     "https://helpamis.misa.vn/amis-cham-cong/kb/quy-dinh-di-muon-ve-som/",
+     "help/pic14_2.png"
+    ],
+    [
+     "Đi công tác",
+     "Khai báo địa điểm, tiếp nhận đơn và tổng hợp số ngày đi công tác tại từng nơi.",
+     "Kế toán có căn cứ tính khoản chi theo đơn giá của từng địa điểm.",
+     "https://helpamis.misa.vn/amis-cham-cong/kb/quy-dinh-di-cong-tac/",
+     "help/pic15_0.png"
+    ]
+   ]
+  ],
+  [
+   "Quản lý ca làm việc",
+   [
+    [
+     "Khai báo ca",
+     "Khai báo khung giờ làm việc cho từng loại ca.",
+     "Các bộ phận dùng chung quy ước khi tính giờ làm.",
+     "https://helpamis.misa.vn/amis-cham-cong/kb/khai-bao-ca-lam-viec/",
+     "help/pic16_0.png"
+    ],
+    [
+     "Phân ca chi tiết",
+     "Lập bảng phân ca chi tiết để gán ca cho từng nhân viên.",
+     "Quản lý biết ai phụ trách từng khung giờ khi cần đổi ca.",
+     "https://helpamis.misa.vn/amis-cham-cong/kb/khai-bao-ca-lam-viec-tren-amis-cham-cong/",
+     "help/pic17_3.png"
+    ],
+    [
+     "Bảng phân ca tổng hợp",
+     "Quản lý xem lịch làm việc trên bảng phân ca tổng hợp.",
+     "Dễ rà soát nhân sự theo ca khi lịch thay đổi.",
+     "https://helpamis.misa.vn/amis-cham-cong/kb/bang-phan-ca-tong-hop/",
+     "help/pic18_1.png"
+    ],
+    [
+     "Đăng ký ca",
+     "Nhân viên đăng ký ca theo quy trình doanh nghiệp thiết lập.",
+     "Quản lý có căn cứ sắp lịch theo khả năng tham gia của nhân viên.",
+     "https://helpamis.misa.vn/amis-cham-cong/kb/dang-ky-ca/",
+     "help/pic36_5.gif"
+    ]
+   ]
+  ],
+  [
+   "Chấm công",
+   [
+    [
+     "Quy định chấm công",
+     "Thiết lập số công chuẩn, hình thức ghi nhận giờ làm và đối tượng áp dụng.",
+     "Nhân sự có thể áp dụng đúng cách tính cho từng nhóm nhân viên.",
+     "https://helpamis.misa.vn/amis-cham-cong/kb/quy-dinh-cham-cong/",
+     "help/pic19_0.png"
+    ],
+    [
+     "Bảng công chi tiết",
+     "Theo dõi ngày làm, ngày nghỉ và thời gian đi muộn, về sớm của từng người trên bảng công chi tiết.",
+     "Nhân sự có thể giải thích cách tính công cho từng ngày cụ thể.",
+     "https://helpamis.misa.vn/amis-cham-cong/kb/bang-cham-cong-chi-tiet-lam-them-gio/",
+     "help/pic20_5.png"
+    ],
+    [
+     "Tổng hợp công",
+     "Tổng hợp công tháng, gửi nhân viên xác nhận rồi chuyển dữ liệu sang tính lương.",
+     "Giảm việc nhập lại số công giữa hai bộ phận.",
+     "https://helpamis.misa.vn/amis-cham-cong/kb/tinh-nang-cham-cong-tong-hop/",
+     "help/pic21_3.png"
+    ],
+    [
+     "Dữ liệu chấm công",
+     "Xem dữ liệu chấm công đồng bộ từ các nguồn và kiểm tra bản ghi cần sửa.",
+     "Phát hiện sai lệch từ dữ liệu gốc trước khi tổng hợp.",
+     "https://helpamis.misa.vn/amis-cham-cong/kb/theo-doi-du-lieu-cham-cong/",
+     "help/pic22_1.png"
+    ],
+    [
+     "Xác nhận công",
+     "Nhân viên phản hồi trực tiếp trên bảng công được gửi xác nhận.",
+     "Bộ phận nhân sự dễ xác định kỳ công cần kiểm tra.",
+     "https://helpamis.misa.vn/amis-cham-cong/kb/xac-nhan-cong/",
+     "help/pic39_0.jpeg"
+    ],
+    [
+     "Lịch sử chấm công",
+     "Nhân viên tra cứu các lượt chấm công đã ghi nhận.",
+     "Nhân viên có thể tự kiểm tra giờ vào ra trước khi liên hệ nhân sự.",
+     "https://helpamis.misa.vn/amis-cham-cong/kb/nhan-vien-theo-doi-lich-su-cham-cong-quan-ly-phe-duyet-cham-cong-dinh-vi-gps-wi-fi/",
+     "help/pic40_0.png"
+    ]
+   ]
+  ],
+  [
+   "Quản lý đơn từ",
+   [
+    [
+     "Quy định làm đơn",
+     "Tùy chỉnh thông tin cần khai và quy trình phê duyệt cho từng loại đơn.",
+     "Làm rõ trách nhiệm của từng cấp duyệt.",
+     "https://helpamis.misa.vn/amis-cham-cong/kb/quy-dinh-lam-don/",
+     "help/pic23_4.png"
+    ],
+    [
+     "Các loại đơn",
+     "Theo dõi đơn xin nghỉ, làm thêm, công tác, đi muộn, về sớm hoặc đề nghị cập nhật công.",
+     "Người phụ trách dễ tra cứu lý do khi giờ làm thực tế khác lịch đã phân.",
+     "https://helpamis.misa.vn/amis-cham-cong/kb/quan-ly-cac-loai-don/",
+     "help/pic24_0.png"
+    ],
+    [
+     "Nghỉ phép",
+     "Theo dõi số phép đã sử dụng theo chu kỳ nghỉ phép của đơn vị.",
+     "Quản lý có căn cứ cân nhắc đơn nghỉ và bố trí người thay thế.",
+     "https://helpamis.misa.vn/amis-cham-cong/kb/bang-tong-hop-nghi-phep/",
+     "help/pic25_3.png"
+    ],
+    [
+     "Nghỉ bù",
+     "Theo dõi số dư đầu kỳ, giờ làm thêm quy đổi thành nghỉ bù và số giờ nghỉ bù trên bảng tổng hợp.",
+     "Quản lý có căn cứ kiểm tra số giờ còn lại trước khi bố trí lịch nghỉ.",
+     "https://helpamis.misa.vn/amis-cham-cong/kb/bang-tong-hop-nghi-bu/",
+     "help/pic26_0.png"
+    ],
+    [
+     "Kế hoạch nghỉ năm",
+     "Lập bảng kế hoạch năm để nhân viên đăng ký ngày nghỉ hoặc nhân sự đăng ký hộ.",
+     "Quản lý có thể phát hiện sớm các thời điểm nhiều người cùng nghỉ.",
+     "https://helpamis.misa.vn/amis-cham-cong/kb/ke-hoach-nghi-phep-nam/",
+     "help/pic27_0.png"
+    ],
+    [
+     "Duyệt nghỉ phép",
+     "Quản lý xem và xử lý đơn xin nghỉ trên web hoặc điện thoại.",
+     "Bộ phận có thể chủ động sắp xếp người thay ca khi quản lý đi công tác.",
+     "https://helpamis.misa.vn/amis-cham-cong/kb/quan-ly-duyet-don-xin-nghi-cua-nhan-vien/",
+     "help/pic41_1.jpeg"
+    ]
+   ]
+  ],
+  [
+   "Báo cáo thống kê",
+   [
+    [
+     "Tổng quan",
+     "Quản lý xem biểu đồ nghỉ, đi muộn, về sớm và làm thêm.",
+     "Nhận ra thời điểm thiếu người để điều chỉnh lịch làm.",
+     "https://helpamis.misa.vn/amis-cham-cong/kb/bieu-do-tong-quan/",
+     "help/pic28_1.png"
+    ],
+    [
+     "Báo cáo chi tiết",
+     "Tra cứu tình hình đi làm, nghỉ và công tác của nhân viên.",
+     "Đối chiếu từng trường hợp trước khi chốt công.",
+     "https://helpamis.misa.vn/amis-cham-cong/kb/bao-cao-chi-tiet/",
+     "help/pic29_0.png"
+    ]
+   ]
+  ]
+ ],
+ [
+  [
+   "Xây dựng chính sách lương",
+   [
+    [
+     "Thành phần lương",
+     "Khai báo các khoản thu nhập và khấu trừ trong danh mục thành phần lương. Đặt giá trị bằng số hoặc công thức để sử dụng trong mẫu bảng lương.",
+     "Các đơn vị dùng chung định nghĩa cho cùng một khoản thu nhập.",
+     "https://helpamis.misa.vn/amis-tien-luong/kb/quan-ly-khoan-muc-luong/",
+     "help/pic53_0.png"
+    ],
+    [
+     "Mẫu bảng lương",
+     "Thiết lập mẫu bảng lương theo đơn vị và vị trí công việc.",
+     "Bộ phận kinh doanh và khối văn phòng có thể dùng mẫu phù hợp với chính sách riêng.",
+     "https://helpamis.misa.vn/amis-tien-luong/kb/mau-bang-luong/",
+     "help/pic54_4.png"
+    ]
+   ]
+  ],
+  [
+   "Tổng hợp dữ liệu tính lương",
+   [
+    [
+     "Chấm công",
+     "Lấy dữ liệu bảng công tổng hợp từ AMIS Chấm công vào AMIS Tiền lương.",
+     "Hai bộ phận có thể đối chiếu trên cùng nguồn dữ liệu ngày công.",
+     "https://helpamis.misa.vn/amis-tien-luong/kb/cham-cong/",
+     "help/pic55_1.gif"
+    ],
+    [
+     "Doanh số",
+     "Lập bảng tổng hợp doanh số để làm căn cứ tính lương.",
+     "Quản lý có thể đối chiếu thu nhập với kết quả bán hàng.",
+     "https://helpamis.misa.vn/amis-tien-luong/kb/doanh-so/",
+     "help/pic56_1.png"
+    ],
+    [
+     "KPI",
+     "Lập bảng tổng hợp kết quả KPI phục vụ tính lương.",
+     "Nhân sự có dữ liệu để giải thích khoản thu nhập theo hiệu suất.",
+     "https://helpamis.misa.vn/amis-tien-luong/kb/kpi/",
+     "help/pic57_1.png"
+    ],
+    [
+     "Sản phẩm",
+     "Khai báo dữ liệu sản phẩm làm căn cứ tính lương.",
+     "Bộ phận sản xuất có thể đối chiếu tiền lương với sản lượng.",
+     "https://helpamis.misa.vn/amis-tien-luong/kb/san-pham/",
+     "help/pic58_0.png"
+    ],
+    [
+     "Thu nhập khác",
+     "Ghi nhận khoản thu nhập phát sinh ngoài lương và phụ cấp cố định.",
+     "Hạn chế bỏ sót khoản phải trả khi tổng hợp lương.",
+     "https://helpamis.misa.vn/amis-tien-luong/kb/thu-nhap-khac/",
+     "help/pic59_3.png"
+    ],
+    [
+     "Khấu trừ khác",
+     "Khai báo riêng khoản khấu trừ phát sinh theo nhân viên.",
+     "Dễ đối chiếu lý do chênh lệch giữa thu nhập và số thực nhận.",
+     "https://helpamis.misa.vn/amis-tien-luong/kb/khau-tru-khac/",
+     "help/pic60_2.png"
+    ]
+   ]
+  ],
+  [
+   "Tính lương",
+   [
+    [
+     "Lập bảng lương",
+     "Lập bảng lương theo mẫu và dữ liệu của kỳ để tính các khoản cho từng nhân viên.",
+     "Giảm thao tác tính lại từng dòng trên bảng tính riêng.",
+     "https://helpamis.misa.vn/amis-tien-luong/kb/lap-bang-luong/",
+     "help/pic61_3.png"
+    ],
+    [
+     "Tạm ứng lương",
+     "Lập bảng tạm ứng cho một hoặc nhiều nhân viên, kể cả trường hợp doanh nghiệp chi lương hai lần trong tháng.",
+     "Kế toán có căn cứ đối chiếu khoản đã ứng trước khi thanh toán phần còn lại.",
+     "https://helpamis.misa.vn/amis-tien-luong/kb/tam-ung-luong/",
+     "help/pic62_0.png"
+    ],
+    [
+     "Tổng hợp lương",
+     "Gộp dữ liệu từ các bảng lương vào bảng tổng hợp.",
+     "Lãnh đạo có thể xem tổng chi phí thay vì cộng từng bảng riêng.",
+     "https://helpamis.misa.vn/amis-tien-luong/kb/tong-hop-luong/",
+     "help/pic63_3.png"
+    ],
+    [
+     "Phân bổ lương",
+     "Phân bổ chi phí lương theo bộ phận để phục vụ hạch toán trên AMIS Kế toán.",
+     "Doanh nghiệp xác định chi phí nhân sự của từng đơn vị.",
+     "https://helpamis.misa.vn/amis-tien-luong/kb/phan-bo-luong/",
+     "help/pic64_5.png"
+    ],
+    [
+     "Thuế tạm tính",
+     "Tạo bảng tổng hợp thuế tạm tính và rà soát giá trị theo nhân viên.",
+     "Kế toán có thêm bước đối chiếu số thuế trong kỳ.",
+     "https://helpamis.misa.vn/amis-tien-luong/kb/tong-hop-thue-tam-tinh/",
+     "help/pic65_2.png"
+    ],
+    [
+     "Quyết toán thuế",
+     "Lập bảng quyết toán, kiểm tra danh sách nhân viên và điều chỉnh thông tin ủy quyền quyết toán thuế.",
+     "Người phụ trách có thể rà soát đối tượng và dữ liệu trước khi hoàn tất quyết toán.",
+     "https://helpamis.misa.vn/amis-tien-luong/kb/quyet-toan-thue/",
+     "help/pic66_3.png"
+    ]
+   ]
+  ],
+  [
+   "Chi trả lương",
+   [
+    [
+     "Lập bảng chi trả",
+     "Lập bảng chi trả cho nhân viên dựa trên dữ liệu lương.",
+     "Kế toán có căn cứ đối chiếu số tiền cần thanh toán.",
+     "https://helpamis.misa.vn/amis-tien-luong/kb/lap-bang-chi-tra/",
+     "help/pic67_3.png"
+    ],
+    [
+     "Tổng hợp chi trả",
+     "Tổng hợp các bảng chi trả lương và chuyển thông tin sang kế toán.",
+     "Kế toán có thể đối chiếu số tiền cần thanh toán theo từng đợt.",
+     "https://helpamis.misa.vn/amis-tien-luong/kb/lap-bang-tong-hop-chi-tra-luong-va-chuyen-ke-toan/",
+     "help/pic68_0.png"
+    ],
+    [
+     "Trả nợ lương",
+     "Ghi nhận phần lương còn nợ sau khi chốt bảng lương, thực hiện thanh toán và theo dõi công nợ trên báo cáo.",
+     "Doanh nghiệp có thể kiểm tra số tiền còn phải trả cho nhân viên.",
+     "https://helpamis.misa.vn/amis-tien-luong/kb/tra-no-luong/",
+     "help/pic69_2.png"
+    ],
+    [
+     "Xem phiếu lương",
+     "Nhân viên kiểm tra phiếu lương trên web hoặc ứng dụng MISA AMIS.",
+     "Nhân viên chủ động kiểm tra các khoản trong kỳ trước khi hỏi nhân sự.",
+     "https://helpamis.misa.vn/amis-tien-luong/kb/xem-phieu-luong/",
+     "help/pic77_1.gif"
+    ],
+    [
+     "Lịch sử thu nhập",
+     "Tra cứu thống kê lương, thu nhập và công nợ trên AMIS Nhân viên.",
+     "Giảm yêu cầu gửi lại số liệu của các kỳ trước.",
+     "https://helpamis.misa.vn/amis-tien-luong/kb/theo-doi-thong-ke-luong/",
+     "help/pic78_0.gif"
+    ]
+   ]
+  ],
+  [
+   "Báo cáo thống kê",
+   [
+    [
+     "Tổng quan ngân sách",
+     "Theo dõi biểu đồ thực hiện ngân sách lương theo thời gian.",
+     "Lãnh đạo có thể nhận diện chênh lệch với kế hoạch để rà soát chi phí.",
+     "https://helpamis.misa.vn/amis-tien-luong/kb/bieu-do-tong-quan-2/",
+     "help/pic70_5.png"
+    ],
+    [
+     "Báo cáo chi tiết",
+     "Phân tích cơ cấu thu nhập, biến động lương và tổng chi phí lương.",
+     "Hỗ trợ đánh giá tác động của chính sách đãi ngộ đến quỹ lương.",
+     "https://helpamis.misa.vn/amis-tien-luong/kb/bao-cao-chi-tiet-2/",
+     "help/pic71_2.png"
+    ]
+   ]
+  ]
+ ]
+];
 function globe(){
  const canvas=$('#sky'),c=canvas.getContext('2d');canvas.width=canvas.height=960;c.scale(1.6,1.6);c.translate(300,300);
  const glow=c.createRadialGradient(0,0,0,0,0,300);glow.addColorStop(0,'#11688677');glow.addColorStop(.65,'#13e6f322');glow.addColorStop(1,'#1488ff00');
@@ -163,93 +842,128 @@ function globe(){
  }draw(0)
 }
 const icons=['M4 4h6v6H4z M14 4h6v6h-6z M4 14h6v6H4z M14 14h6v6h-6z','M3 5h18v16H3z M3 10h18 M8 3v4 M16 3v4 M8 15l3 3 5-5','M12 22Q-4 6 12 2Q28 6 12 22 M9 10a3 3 0 1 0 6 0a3 3 0 1 0 -6 0','M12 2a10 10 0 1 1 0 20a10 10 0 1 1 0-20 M12 6v6l5 3','M3 12h5l3-9 4 18 3-9h4','M3 4h18v16H3z M7 12l4 4 6-8','M3 8h17l-4-4 M21 16H4l4 4','M4 20V9 M12 20V4 M20 20V12','M2 5h20v14H2z M9 12a3 3 0 1 0 6 0a3 3 0 1 0 -6 0','M5 7h6 M8 4v6 M15 7h5 M5 15l5 5 M5 20l5-5 M15 16h5 M15 19h5'];
-const labels=['Tổng quan','Phân ca & đổi ca','Cách chấm công','Tính công hằng ngày','Nghỉ phép & tăng ca','Duyệt đơn','Chuyển công sang lương','Lịch & bảng công','Tổng quan','Công thức lương','Mẫu bảng lương','Hình thức trả lương','Tính lương tự động','Kết nối dữ liệu','Phiếu lương','Báo cáo'];
-const groups=['Chấm công','Tiền lương'];
-function go(l,source,returning=false){
- cancelAnimationFrame(frame);level=l;
- const pos=source?.getBoundingClientRect();
+const $=q=>document.querySelector(q),scene=$('#scene'),modal=$('#zoom'),light=$('#light'),stage=$('#stage'),expand=$('#expand'),seen=new Set();
+let frame,product=-1,category=0,topic=0,start,own=false;
+const motion=()=>!matchMedia('(prefers-reduced-motion: reduce)').matches;
+const names=['AMIS Thông tin nhân sự','AMIS Chấm công','AMIS Tiền lương'];
+const slugs=['thong-tin-nhan-su','cham-cong','tien-luong'];
+const tone=['115,191,255','100,246,223','184,163,255'];
+const summaries=[
+ 'Theo dõi hồ sơ, hợp đồng và các thay đổi trong quá trình làm việc của nhân viên.',
+ 'Quản lý ca làm, giờ vào ra và đơn từ trước khi chuyển bảng công sang tính lương.',
+ 'Từ chính sách lương và dữ liệu đầu vào đến chi trả và báo cáo chi phí.'
+];
+const overview=[
+ ['Quản lý hồ sơ từ khi tiếp nhận đến khi nhân viên cập nhật thông tin.','Theo dõi hợp đồng, phụ lục và thủ tục chấm dứt hợp đồng.','','','','','','','Tổ chức chương trình phúc lợi và theo dõi đăng ký tham gia.','','','Xem cơ cấu nhân sự và tự tạo báo cáo theo nhu cầu quản lý.','','','',''],
+ ['Chọn cách ghi nhận giờ vào ra phù hợp với từng nơi làm việc.','Thiết lập cách ghi nhận thời gian làm thêm, ngày nghỉ, đi muộn và công tác.','Khai báo khung giờ, xếp lịch và theo dõi ca của từng người.','Từ dữ liệu giờ vào ra, nhân sự lập bảng công và gửi nhân viên xác nhận.','Thiết lập quy trình duyệt đơn và theo dõi quỹ nghỉ của nhân viên.','Xem xu hướng đi làm, nghỉ và tăng ca rồi tra cứu từng trường hợp.'],
+ ['Quy định các khoản thu nhập, khấu trừ và cách trình bày trên bảng lương.','Tập hợp ngày công, kết quả công việc và các khoản phát sinh trong kỳ.','Lập bảng lương, đối chiếu tạm ứng, phân bổ chi phí và xử lý thuế.','Theo dõi số tiền cần trả, công nợ và phiếu lương của nhân viên.','Đối chiếu ngân sách với chi phí và phân tích thu nhập qua các kỳ.']
+];
+const extra=[
+'M4 21v-2a6 6 0 0 1 12 0v2 M10 3a4 4 0 1 0 .01 0 M17 4q6 3 0 7 M18 14q4 1 4 6',
+'M5 2h10l4 4v16H5z M14 2v6h5 M8 12h8 M8 16h5',
+'M4 12l5 5L20 6 M4 20h16',
+'M12 2l3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z',
+'M12 3L2 21h20z M12 9v5 M12 17v.3',
+'M3 10h18v11H3z M2 6h20v4H2z M12 6v15 M12 6C3 7 6-3 12 6C18-3 21 7 12 6',
+'M8 3l-6 4 3 5 3-2v11h8V10l3 2 3-5-6-4q-4 6-8 0',
+'M12 2v7 M8 5h8V1H8z M4 16v-4h16v4 M1 16h6v6H1z M9 16h6v6H9z M17 16h6v6h-6z',
+'M3 20V4 M3 20h18 M6 15l5-6 4 3 6-8 M16 4h5v5',
+'M3 4h18v16H3z M7 8h10 M7 12h10 M7 16h4'
+];
+const paths=icons.concat(extra);
+const svg=i=>'<svg aria-hidden="true" viewBox="0 0 24 24"><path d="'+paths[i]+'"/></svg>';
+const symbols=[[10,11,12,5,6,6,13,14,15,17,16,7,1,10,0,19],[2,3,1,5,11,7],[9,19,8,6,18]];
+function animateIn(origin){
+ if(!motion())return;
+ scene.querySelectorAll('.hero>div>*,canvas,h2,.orb,.tile,.rail,.intro').forEach((el,j)=>{
+ const r=el.getBoundingClientRect(),fly=origin&&el.matches('.orb,.tile');
+ const x=fly?origin.left+origin.width/2-r.left-r.width/2:0,y=fly?origin.top+origin.height/2-r.top-r.height/2:16;
+ el.animate([{opacity:0,transform:'translate('+x+'px,'+y+'px) scale('+(fly ? .28 : .95)+')'},{opacity:1,transform:'none'}],{duration:510,delay:Math.min(j,10)*36,fill:'backwards',easing:'cubic-bezier(.18,.86,.25,1)'})
+ })
+}
+function go(level,source){
+ const origin=source?.getBoundingClientRect();
+ cancelAnimationFrame(frame);
  scene.replaceChildren();scrollTo(0,0);
- if(l<0){
- scene.innerHTML='<div class=hero><div><small>MISA AMIS · QUẢN TRỊ NHÂN SỰ</small><h1>Khám phá<br>giải pháp <span>HRM</span></h1><p>Từ lịch làm việc đến phiếu lương, MISA AMIS giúp doanh nghiệp quản lý ca làm, tính lương và theo dõi chi phí nhân sự.</p><button id=explore>Khám phá　→</button></div><canvas id=sky aria-hidden=true></canvas></div>';
- $('#explore').onclick=e=>go(0,e.currentTarget);globe()
+ if(level===0){
+ scene.innerHTML='<div class=hero><div><small>MISA AMIS · QUẢN TRỊ NHÂN SỰ</small><h1>Khám phá<br>giải pháp <span>HRM</span></h1><p>Quản lý hồ sơ nhân viên, chấm công và tính lương trong cùng hệ sinh thái MISA AMIS.</p><button id=explore>Khám phá　→</button></div><canvas id=sky aria-hidden=true></canvas></div>';
+ $('#explore').onclick=e=>go(1,e.currentTarget);globe()
  }else{
- scene.innerHTML='<small>'+(l?'MISA AMIS · 08 TÍNH NĂNG':'MISA AMIS · HRM')+'</small><h2>'+(l?groups[l-1]:'Chọn phân hệ')+'</h2><div class="cluster '+(l?'':'pair')+'"></div><div class=actions><button id=up>← '+(l?'Phân hệ':'Giới thiệu')+'</button>'+(l?'<button id=switch>'+groups[2-l]+' →</button>':'')+'</div>';
- $('#up').onclick=e=>go(l?0:-1,e.currentTarget);if(l)$('#switch').onclick=e=>go(3-l,e.currentTarget);
- for(let j=0;j<(l?8:2);j++){
- let i=(l-1)*8+j,btn=document.createElement('button');
- btn.className='orb'+(l===2?' pay':'')+(seen.has(i)?' seen':'')+(returning&&i===n?' current':'');
- btn.style.setProperty('--delay',-j*1.37+'s');
- btn.innerHTML='<svg aria-hidden=true viewBox="0 0 24 24"><path d="'+icons[l?[0,1,2,3,4,5,6,1,0,9,1,8,5,6,8,7][i]:j?8:3]+'"/></svg>'+(l?labels[i]:groups[j]+'<em>8 tính năng →</em>');
- btn.onclick=()=>l?openSlide(i,btn):go(j+1,btn);$('.cluster').append(btn)
- }}
- scene.focus({preventScroll:true});
- if(returning){$('.current').focus({preventScroll:true});$('.current').scrollIntoView({block:'center'});return}
- if(motion()){
- scene.querySelectorAll('.orb,.hero>div>*,canvas,h2,.actions').forEach((el,j)=>{
- const r=el.getBoundingClientRect(),orb=el.classList.contains('orb');
- let x=orb&&pos?pos.left+pos.width/2-r.left-r.width/2:0,y=orb&&pos?pos.top+pos.height/2-r.top-r.height/2:24;
- el.animate([{transform:'translate('+x+'px,'+y+'px) scale('+(orb?.12:.93)+')',opacity:0},{transform:'none',opacity:1}],{duration:600,delay:j*48,fill:'backwards',easing:'cubic-bezier(.18,.83,.26,1.1)'})
- })}
-}
-$('#home').onclick=()=>go(-1);
-function openSlide(i,btn){
- const r=btn.getBoundingClientRect();modal.showModal();show(i);
- modal.style.transformOrigin=(r.left+r.width/2)+'px '+(r.top+r.height/2)+'px';
- if(motion())modal.animate([{transform:'scale(.16)',opacity:.1},{transform:'none',opacity:1}],{duration:400,easing:'cubic-bezier(.2,.8,.25,1)'})
-}
-const light=$('#light'),example=$('#example');
-$('#visual').onclick=()=>{const image=$('#light img');image.src=example.src;image.alt=example.alt;light.showModal()};
-$('#exitLight').onclick=$('#light img').onclick=()=>light.close();
-const spots=$('#spots');
-function fitSpots(){
- const w=Math.min(big.clientWidth,big.clientHeight*16/9);
- spots.style.width=w+'px';spots.style.height=w*9/16+'px';
-}
-new ResizeObserver(fitSpots).observe(big);
-function topics(){
- const host=$('#topics'),panel=$('#detail');
- host.replaceChildren();spots.replaceChildren();
- if(n===2)[[25.4,26.2],[37.5,77.2],[12.6,77.2],[42.6,46.7],[8.6,46.7]].forEach(([x,y],i)=>{
-  const btn=document.createElement('button');btn.style.left=x+'%';btn.style.top=y+'%';btn.title=branches[n][i][0];btn.setAttribute('aria-label',btn.title);btn.onclick=()=>{select(i);host.children[i+1].focus({preventScroll:true})};spots.append(btn)
- });
- function select(j){
-  [...host.children].forEach((b,k)=>b.setAttribute('aria-pressed',k===j+1));
-  panel.hidden=j<0;spots.hidden=j>=0;fitSpots();
-  if(j<0){example.removeAttribute('src');return}
-  const [label,feature,value,url,photo]=branches[n][j];
-  $('#crumb').textContent=groups[n>>3]+'  /  '+labels[n];
-  $('#subject').textContent=label;
-  $('#feature').textContent=feature;$('#value').textContent=value;
-  $('#guide').href=url;example.alt='HelpAMIS · '+label;example.src=photo;
-  panel.scrollTop=0;
-  if(motion())panel.animate([{opacity:0,transform:'translateY(14px) scale(.965)'},{opacity:1,transform:'none'}],{duration:320,easing:'ease-out'});
+ const feature=level===3,eco=level===2;
+ scene.style.setProperty('--tone',feature?tone[product]:tone[1]);
+ scene.innerHTML='<small class=sectionTag>'+(feature?'HỆ SINH THÁI PHẦN MỀM':'MISA AMIS · HRM')+'</small><h2>'+(feature?names[product]:eco?'Hệ sinh thái phần mềm':'Khám phá giải pháp HRM')+'</h2><p class=intro>'+(feature?summaries[product]:eco?'Chọn phần mềm để khám phá từng nghiệp vụ.':'')+'</p><div id=choices></div><div class=rail><button id=up>← '+['','Giới thiệu','Menu chính','Hệ sinh thái'][level]+'</button></div>';
+ $('#up').onclick=e=>go(level-1,e.currentTarget);
+ const choices=$('#choices');
+ if(feature){
+ choices.className='grid'+(product===0?' dense':'');
+ const help=document.createElement('a');help.href='https://helpamis.misa.vn/amis-'+slugs[product]+'/';help.textContent='HelpAMIS ↗';help.target='_blank';help.rel='noopener noreferrer';$('.rail').append(help);
+ catalog[product].forEach(([title,items],j)=>{
+ const btn=document.createElement('button');btn.className='tile';btn.setAttribute('aria-haspopup','dialog');
+ btn.innerHTML='<span class=lens>'+svg(symbols[product][j])+'</span><span>'+title+'<em>'+(items.length>1?items.length+' nội dung':'Xem chi tiết')+' ↗</em></span>';
+ btn.classList.toggle('seen',seen.has(product+'-'+j));btn.onclick=()=>openDetail(j,btn);choices.append(btn)
+ })
+ }else{
+ choices.className='cluster';
+ const list=eco?names:['Hệ sinh thái phần mềm','Lợi ích cho doanh nghiệp','Các con số thống kê'];
+ list.forEach((name,j)=>{
+ const btn=document.createElement('button');btn.className='orb';btn.style.setProperty('--c',tone[eco?j:[1,0,2][j]]);btn.style.setProperty('--delay',-j*1.5+'s');
+ btn.innerHTML=svg((eco?[10,3,8]:[17,13,18])[j])+'<span>'+name+'</span><em>'+(eco?catalog[j].length+' nhóm nghiệp vụ →':j?'Sắp cập nhật':'3 phần mềm →')+'</em>';
+ if(!eco&&j){btn.disabled=true;btn.classList.add('coming')}else btn.onclick=()=>{if(eco)product=j;go(level+1,btn)};
+ choices.append(btn)
+ })
  }
- ['Slide gốc',...branches[n].map(row=>row[0])].forEach((label,k)=>{
-  const btn=document.createElement('button'),mark=document.createElement('i');
-  mark.textContent=k?String(k).padStart(2,'0'):'▤';mark.setAttribute('aria-hidden','true');
-  btn.append(mark,label);btn.onclick=()=>select(k-1);host.append(btn)
+ }
+ scene.focus({preventScroll:true});animateIn(origin)
+}
+$('#home').onclick=()=>go(0);
+function openDetail(j,btn){
+ const r=btn.getBoundingClientRect();
+ modal.style.transformOrigin=(r.left+r.width/2)+'px '+(r.top+r.height/2)+'px';
+ modal.showModal();show(j);
+ if(motion())modal.animate([{opacity:.1,transform:'scale(.23)'},{opacity:1,transform:'none'}],{duration:400,easing:'cubic-bezier(.18,.8,.25,1)'})
+}
+function select(i){
+ topic=i;
+ const [title,items]=catalog[product][category], [label,feature,value,url,photo]=items[i];
+ const context=overview[product][category];
+ $('#context').hidden=!context;$('#context').textContent=context;
+ $('#crumb').textContent=names[product]+(items.length>1?'  /  '+title:'');
+ $('#subject').textContent=items.length>1?label:title;
+ $('#feature').textContent=feature;$('#value').textContent=value;$('#guide').href=url;
+ const image=$('#example');image.alt='HelpAMIS · '+label;image.src=photo;
+ $('#detail').scrollTop=0;
+ [...$('#topics').children].forEach((b,k)=>b.setAttribute('aria-pressed',k===i));
+ if(motion())$('#detail').animate([{opacity:.2,transform:'translateY(16px)'},{opacity:1,transform:'none'}],{duration:320,easing:'ease-out'})
+}
+function show(j){
+ const sections=catalog[product];category=(j+sections.length)%sections.length;
+ const [title,items]=sections[category];seen.add(product+'-'+category);
+ $('#num').textContent=(category+1)+' / '+sections.length;
+ $('#progress').style.width=(category+1)*100/sections.length+'%';
+ const host=$('#topics');host.replaceChildren();
+ if(items.length>1)items.forEach(([name],k)=>{
+ const btn=document.createElement('button');btn.innerHTML='<i aria-hidden=true>'+String(k+1).padStart(2,'0')+'</i>'+name;
+ btn.onclick=()=>select(k);host.append(btn)
  });
- select(-1);$('#caption').scrollTop=0
+ $('#caption').scrollTop=0;select(0)
 }
-function show(i,dir=0){
- n=(i+16)%16;seen.add(n);
- $('#num').textContent=(n+1)+' / 16';topics();$('#progress').style.width=(n+1)*6.25+'%';
- big.alt=data[n].join(". ");big.onload=()=>{if(dir&&motion())big.animate([{transform:'translateX('+dir*60+'px)',opacity:.1},{transform:'none',opacity:1}],{duration:340,easing:'ease-out'})};
- big.src='slide'+n+'.jpg';for(let k of [1,15])new Image().src='slide'+((n+k)%16)+'.jpg'
-}
-function step(d){show(n+d,d)}
-go(-1);
+function step(d){show(category+d)}
+$('#visual').onclick=()=>{const image=$('#light img');image.src=$('#example').src;image.alt=$('#example').alt;light.showModal()};
+$('#exitLight').onclick=$('#light img').onclick=()=>light.close();
 $('#back').onclick=()=>step(-1);$('#forward').onclick=()=>step(1);
+$('#closeBtn').onclick=()=>modal.close();
 expand.hidden=!document.fullscreenEnabled;
 expand.onclick=async()=>{try{if(document.fullscreenElement)await document.exitFullscreen();else await document.documentElement.requestFullscreen()}catch{expand.hidden=true}};
-let own=false;
 document.onfullscreenchange=()=>{own=!!document.fullscreenElement;expand.textContent=own?'Thu nhỏ':'⛶ Toàn màn hình'};
-$('#closeBtn').onclick=()=>modal.close();
 modal.onclose=()=>{
  if(own&&document.fullscreenElement)document.exitFullscreen().catch(()=>{});
- go(1+Math.floor(n/8),null,true);
+ document.querySelectorAll('.tile').forEach((btn,j)=>{
+ btn.classList.toggle('seen',seen.has(product+'-'+j));btn.classList.toggle('current',j===category)
+ });
+ $('.current').focus({preventScroll:true});$('.current').scrollIntoView({block:'nearest'})
 };
 modal.onkeydown=e=>{if(['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();step(e.key==='ArrowLeft'?-1:1)}};
 stage.ontouchstart=e=>start=e.touches.length===1?e.touches[0]:null;
 stage.ontouchend=e=>{if(!start)return;const t=e.changedTouches[0],dx=t.clientX-start.clientX;if(Math.abs(dx)>55&&Math.abs(dx)>Math.abs(t.clientY-start.clientY)*1.5)step(dx<0?1:-1);start=null};
+go(0);
 </script></html>
