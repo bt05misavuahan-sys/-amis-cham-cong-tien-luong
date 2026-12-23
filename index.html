@@ -21,42 +21,49 @@
   src: url(700.ttf) format('truetype');
 }
 
-*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 85% 24%,#095363,transparent 45%),#06182d;color:white;font:17px/1.6 Arial,sans-serif}main{width:min(1140px,90%);margin:auto}nav,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}nav,footer{padding:23px 0;border-bottom:1px solid #ffffff26}b,small{color:#66f5d3}small{font-weight:bold;letter-spacing:2px}section{display:grid;grid-template-columns:1fr 1fr;gap:5%;align-items:center;padding:85px 0}h1{font-size:clamp(39px,5vw,74px);line-height:1.13;letter-spacing:-.045em;margin:22px 0}p,footer{color:#bfd1df}button,a{display:inline-block;font:600 15px Arial;color:white;background:transparent;border:1px solid #ffffff50;border-radius:30px;padding:13px 19px;cursor:pointer;text-decoration:none}button:hover,a:hover,.on{background:#65f5d3;color:#042537}.panel{background:#ffffff0b;border:1px solid #ffffff36;border-radius:22px;padding:24px;box-shadow:0 25px 60px #03111c55}svg{width:100%;margin:20px 0}h2{font-size:clamp(28px,3vw,44px);line-height:1.2;margin:15px 0 28px}img{width:100%;display:block;border-radius:14px;cursor:zoom-in}dialog{padding:0;width:96vw;background:#041629;border:none}dialog::backdrop{background:#000c}dialog img{max-height:94vh;object-fit:contain;cursor:zoom-out}#viewer{padding:36px 0}.row{margin:18px 0}footer{font-size:14px} @media(max-width:800px){section{display:block;padding:40px 0}.panel{margin-top:35px;padding:16px}button,a{padding:11px;font-size:14px}nav{font-size:15px}}
-</style><main><nav><strong>MISA <b>AMIS</b></strong><a download="AMIS-Cham-cong-va-Tinh-luong.pdf" href="AMIS.pdf">Tải PDF ↓</a></nav>
-<section><div><small>QUẢN TRỊ NHÂN SỰ</small><h1>Từ bảng công<br>đến <b>phiếu lương</b></h1><p>Quản lý ca làm, duyệt đơn và chuyển bảng công sang AMIS Tiền lương. Lãnh đạo có thể theo dõi chi phí lương qua báo cáo, nhân viên tự kiểm tra thu nhập trên điện thoại.</p><a class=on href="#viewer" id="explore">Khám phá giải pháp ↓</a></div>
-<div class=panel><strong>Chi phí lương theo tháng</strong><svg viewBox="0 0 450 185" role="img" aria-label="Biểu đồ minh họa chi phí lương sáu tháng"><defs><linearGradient id="g" x2="0" y2="1"><stop stop-color="#56ffdb" stop-opacity=".46"/><stop offset="1" stop-color="#56ffdb" stop-opacity="0"/></linearGradient></defs><path stroke="#ffffff29" d="M15 30H435M15 90H435M15 150H435"/><path fill="url(#g)" d="M15 113L99 70 183 88 267 47 351 59 435 22V150H15Z"/><path fill="none" stroke="#65f5d3" stroke-width="4" d="M15 113L99 70 183 88 267 47 351 59 435 22"/><circle cx="435" cy="22" r="7" fill="white"/><text fill="#cee9ee" font-size="14" y="175" x="4 12 88 96 172 180 256 264 340 348 424 432">T1T2T3T4T5T6</text></svg><small>DỮ LIỆU MINH HỌA</small></div></section>
-<style>
-section{padding:52px 0}#viewer{scroll-margin-top:8px}#modules{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:16px 0}
-#modules button{text-align:left;font-size:clamp(17px,2vw,25px);border-radius:16px;padding:22px}#modules span{float:right}#modules small{display:block;font-size:11px;margin-bottom:10px;color:inherit}
-#list{background:#f4f8fc;color:#0e2844;border-radius:20px;padding:8px 24px}
-article{scroll-margin:12px;border-bottom:1px solid #d6e1ed}article:last-child{border:none}
-summary{display:flex;align-items:center;cursor:pointer;gap:20px;font-weight:bold;padding:19px 0;line-height:1.35;list-style:none}
-summary::-webkit-details-marker{display:none}summary:after{content:'+';margin-left:auto;font-size:23px;font-weight:400}
-summary:hover,details[open] summary,summary small{color:#007367}details[open] summary:after{content:'−'}
-.sheet{display:grid;grid-template-columns:1fr 1.9fr;gap:28px;align-items:center;padding:12px 0 26px}
-.sheet p{color:#405771;margin:10px 0}.sheet h2{font-size:clamp(23px,2.2vw,33px);margin:0}.sheet button,.bar button{color:#005d58;border-color:#a4c9cd}
-.photo{padding:0;border:none;position:relative;border-radius:14px;cursor:zoom-in}.photo span{position:absolute;bottom:8px;right:10px;background:#031b32dd;color:white;padding:7px 11px;border-radius:16px;font-size:12px}
-.bar{display:flex;align-items:center;justify-content:space-between;margin:0 0 18px;font-size:14px}
-dialog{max-width:100%;max-height:100%;width:100%;padding:10px}dialog img{max-height:calc(100dvh - 100px);object-fit:contain}dialog .row{max-width:700px;margin:8px auto}body:has(dialog[open]){overflow:hidden}
-@media(prefers-reduced-motion:no-preference){.sheet{animation:enter .3s ease-out}@keyframes enter{from{opacity:0;transform:translateY(10px)}}}
-@media(max-width:760px){#modules button{padding:13px 9px}#modules small{font-size:10px;letter-spacing:1px}#list{padding:4px 13px}.sheet{display:block;padding:4px 0 12px}.sheet p{font-size:15px}summary{gap:10px;font-size:16px}.bar{font-size:12px}#modules span{display:none}}
+*{box-sizing:border-box}body{margin:0;background:#050e22 radial-gradient(ellipse at 70% 45%,#0a3453,transparent 60%) fixed;color:#f5faff;font:16px/1.65 'Be Vietnam Pro',sans-serif}
+body:before{content:'';position:fixed;inset:0;background:radial-gradient(#76e8ff38 .75px,transparent 1px) 0 0/26px 26px;mask-image:linear-gradient(120deg,transparent,#000);pointer-events:none}
+main{width:min(1180px,90%);margin:auto;position:relative}
+nav,.tools{display:flex;align-items:center;justify-content:space-between;gap:8px}
+nav{height:82px;border-bottom:1px solid #b4eeff24}
+button,a{font:600 14px 'Be Vietnam Pro';cursor:pointer;color:inherit;background:transparent;text-decoration:none;border:1px solid #a4ddec50;border-radius:99px;padding:12px 20px;transition:background .25s,box-shadow .25s,scale .25s}
+button:hover,a:hover{background:#b4eeff19}button:focus-visible,a:focus-visible{outline:3px solid white;outline-offset:4px}
+#home{font-size:20px;border:0;padding:0;font-weight:700;letter-spacing:-.7px}
+b,small{color:#70f7e2}small{font-size:12px;font-weight:600;letter-spacing:2.5px}
+#scene{min-height:calc(100svh - 82px);display:flex;align-items:center;justify-content:center;flex-direction:column;padding:36px 0 56px;text-align:center}
+#scene:focus{outline:none}
+.hero{display:grid;grid-template-columns:1fr 1fr;align-items:center;width:100%;text-align:left}
+h1,h2{margin:18px 0;line-height:1.18;letter-spacing:-.045em;font-size:clamp(38px,5.6vw,80px)}
+h2{font-size:clamp(28px,4vw,51px)}
+h1 span{display:inline;background:linear-gradient(105deg,#74ffe4,#6ac6ff 74%);color:transparent;background-clip:text}
+p{color:#c2d5eb;max-width:510px;font-size:clamp(16px,1.35vw,20px)}
+#explore{margin-top:18px;background:#79f8de;color:#032237;font-size:17px;padding:16px 28px;box-shadow:0 0 42px #42ffce30}
+#explore:hover{scale:1.05;box-shadow:0 0 55px #42ffce65}
+#sky{width:100%;aspect-ratio:1;display:block}
+.cluster{display:grid;align-items:center;grid-template-columns:repeat(4,1fr);gap:clamp(14px,2vw,32px);margin:32px auto;width:min(100%,940px);justify-items:center}
+.pair{grid-template-columns:1fr 1fr;width:min(100%,700px)}
+.orb{--c:85,245,224;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:10px;aspect-ratio:1;width:100%;max-width:min(205px,max(170px,27vh));border-radius:50%;padding:9%;position:relative;text-wrap:balance;font-size:clamp(15px,1.3vw,19px);line-height:1.42;border:1px solid rgba(var(--c),.64);background:radial-gradient(ellipse 35% 13% at 34% 9%,#ffffff36,transparent),radial-gradient(circle at 47% 24%,rgba(var(--c),.22),#081936 63%,rgba(var(--c),.45));box-shadow:inset 0 0 22px rgba(var(--c),.25),0 0 34px rgba(var(--c),.09)}
+.pair .orb{max-width:292px;font-size:clamp(18px,2.2vw,31px)}
+.pay,.pair .orb:last-child{--c:164,163,255}
+.orb svg{width:30%;max-width:72px;stroke:rgb(var(--c));fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.orb:hover,.orb.current{box-shadow:inset 0 0 38px rgba(var(--c),.38),0 0 47px rgba(var(--c),.33);scale:1.055}
+.orb.seen:after{content:'✓';position:absolute;right:10%;top:8%;border-radius:50%;background:#73ffde;color:#063343;width:26px;line-height:26px;font-size:16px}
+.orb em{font:400 13px 'Be Vietnam Pro';color:#deedff}
+.actions{display:flex;gap:10px;justify-content:center}
+#zoom{padding:0;color:white;border:none}body:has(dialog[open]){overflow:hidden}
+@media(prefers-reduced-motion:no-preference){
+.orb svg{animation:float 5s ease-in-out infinite alternate;animation-delay:var(--delay)}
+.orb:hover svg{animation-play-state:paused}
+@keyframes float{from{translate:0 -3px}to{translate:0 2px}}}
+@media(max-width:760px){
+nav{height:66px}#scene{min-height:calc(100svh - 66px);padding:24px 0 40px}
+.hero{display:flex;flex-direction:column;text-align:center}#sky{width:min(78vw,36svh);order:-1}h1{font-size:clamp(36px,9vw,54px);margin:10px 0}p{margin:12px auto}#explore{margin-top:10px}
+.cluster{grid-template-columns:1fr 1fr;max-width:450px;margin:20px auto 28px}.orb{max-width:185px;font-size:14px;gap:6px}.pair .orb{font-size:clamp(15px,4vw,21px);padding:5%}.orb em{font-size:11px}.actions button,nav a{padding:10px 13px;font-size:13px}}
+@media(max-height:560px) and (min-width:761px){.orb{max-width:170px}}
 </style>
+<main><nav><button id=home>MISA <b>AMIS</b></button><a download href="AMIS.pdf">Tải PDF ↓</a></nav>
+<div id=scene tabindex=-1></div></main>
 <style>
-body,button,a{font-family:'Be Vietnam Pro',sans-serif}h1{line-height:1.23;font-size:clamp(35px,5vw,66px)}.sheet h2{line-height:1.35}
-.module{margin:14px 0;background:#0e344b;border:1px solid #ffffff38;border-radius:18px;scroll-margin:12px}
-.module>summary{padding:22px;color:white;font-size:clamp(18px,3vw,26px);line-height:1.5}
-.module>summary small{color:#66f5d3}.module>summary:hover,.module[open]>summary{color:#66f5d3}
-.module>summary:after{content:'Xem 8 mục ＋';font-size:14px}.module[open]>summary:after{content:'Thu gọn −'}
-.items{background:#f5f9fd;color:#10304b;padding:0 22px;border-radius:16px}
-.items summary{line-height:1.55}.bar a,.bar button{color:#00655c;border-color:#a4c9cd}
-.photo{display:block;position:relative}.photo img{aspect-ratio:16/9}
-@media(max-width:600px){.module>summary,.items{padding:14px}.items{padding-block:0}.module>summary:after{font-size:12px}.bar a{padding:9px}summary{font-size:15px}.sheet h2{font-size:21px}}
-</style><div id=viewer><small>THƯ VIỆN TÍNH NĂNG</small><h2>Chọn nội dung để xem chi tiết</h2><details class=module name=group><summary><small>01</small>AMIS Chấm công</summary><div class=items><article><details class=item id="s0" name="topic0"><summary><small>01</small>Tổng quan AMIS Chấm công</summary><div class=sheet><div><h2>Từ lịch làm đến bảng công</h2><p>Quản lý phân ca và duyệt đơn. Nhân viên kiểm tra giờ làm trước khi bộ phận nhân sự chuyển bảng công sang tính lương.</p></div><a href="slide0.jpg" class=photo><img loading=lazy src="slide0.jpg" alt="Tổng quan AMIS Chấm công"><span>Phóng to ⤢</span></a></div><div class=bar><a href="#s15">← Trước</a><span>Slide 1 / 16</span><a href="#s1">Tiếp →</a></div></details></article><article><details class=item id="s1" name="topic0"><summary><small>02</small>Phân ca và đổi ca</summary><div class=sheet><div><h2>Linh hoạt khi thay đổi lịch</h2><p>Quản lý xếp ca cố định hoặc luân phiên. Khi cần đổi ca, nhân viên gửi đề xuất ngay trên điện thoại.</p></div><a href="slide1.jpg" class=photo><img loading=lazy src="slide1.jpg" alt="Phân ca và đổi ca"><span>Phóng to ⤢</span></a></div><div class=bar><a href="#s0">← Trước</a><span>Slide 2 / 16</span><a href="#s2">Tiếp →</a></div></details></article><article><details class=item id="s2" name="topic0"><summary><small>03</small>Hình thức chấm công</summary><div class=sheet><div><h2>Ghi nhận giờ làm tại nhiều địa điểm</h2><p>Doanh nghiệp có thể kết nối máy chấm công hoặc cho nhân viên dùng điện thoại để chấm công qua Wi-Fi, GPS hay nhận diện khuôn mặt.</p></div><a href="slide2.jpg" class=photo><img loading=lazy src="slide2.jpg" alt="Hình thức chấm công"><span>Phóng to ⤢</span></a></div><div class=bar><a href="#s1">← Trước</a><span>Slide 3 / 16</span><a href="#s3">Tiếp →</a></div></details></article><article><details class=item id="s3" name="topic0"><summary><small>04</small>Tính công hằng ngày</summary><div class=sheet><div><h2>Đối chiếu giờ làm mỗi ngày</h2><p>Phần mềm lấy dữ liệu từ máy hoặc ứng dụng chấm công và tính công cho từng nhân viên theo quy định của doanh nghiệp.</p></div><a href="slide3.jpg" class=photo><img loading=lazy src="slide3.jpg" alt="Tính công hằng ngày"><span>Phóng to ⤢</span></a></div><div class=bar><a href="#s2">← Trước</a><span>Slide 4 / 16</span><a href="#s4">Tiếp →</a></div></details></article><article><details class=item id="s4" name="topic0"><summary><small>05</small>Nghỉ phép, đi muộn, về sớm và làm thêm</summary><div class=sheet><div><h2>Theo dõi thời gian làm thêm và nghỉ phép</h2><p>Bộ phận nhân sự xem chi tiết thời gian nghỉ, đi muộn, về sớm và làm thêm trên bảng công. Quản lý có thể xem báo cáo theo nhân viên.</p></div><a href="slide4.jpg" class=photo><img loading=lazy src="slide4.jpg" alt="Nghỉ phép, đi muộn, về sớm và làm thêm"><span>Phóng to ⤢</span></a></div><div class=bar><a href="#s3">← Trước</a><span>Slide 5 / 16</span><a href="#s5">Tiếp →</a></div></details></article><article><details class=item id="s5" name="topic0"><summary><small>06</small>Duyệt đơn</summary><div class=sheet><div><h2>Phê duyệt theo từng cấp</h2><p>Doanh nghiệp thiết lập các bước duyệt đơn. Người quản lý có thể xem và xử lý yêu cầu trên điện thoại.</p></div><a href="slide5.jpg" class=photo><img loading=lazy src="slide5.jpg" alt="Duyệt đơn"><span>Phóng to ⤢</span></a></div><div class=bar><a href="#s4">← Trước</a><span>Slide 6 / 16</span><a href="#s6">Tiếp →</a></div></details></article><article><details class=item id="s6" name="topic0"><summary><small>07</small>Tổng hợp công và chuyển tính lương</summary><div class=sheet><div><h2>Chuyển bảng công sang kỳ lương</h2><p>AMIS Chấm công tự động tổng hợp công. Bộ phận nhân sự chuyển kết quả sang AMIS Tiền lương để tính lương theo kỳ.</p></div><a href="slide6.jpg" class=photo><img loading=lazy src="slide6.jpg" alt="Tổng hợp công và chuyển tính lương"><span>Phóng to ⤢</span></a></div><div class=bar><a href="#s5">← Trước</a><span>Slide 7 / 16</span><a href="#s7">Tiếp →</a></div></details></article><article><details class=item id="s7" name="topic0"><summary><small>08</small>Lịch làm việc và bảng công</summary><div class=sheet><div><h2>Nhân viên tự kiểm tra ngày công</h2><p>Nhân viên xem lịch phân ca và kết quả chấm công hằng ngày. Khi phát hiện sai lệch, họ có thể gửi yêu cầu cập nhật.</p></div><a href="slide7.jpg" class=photo><img loading=lazy src="slide7.jpg" alt="Lịch làm việc và bảng công"><span>Phóng to ⤢</span></a></div><div class=bar><a href="#s6">← Trước</a><span>Slide 8 / 16</span><a href="#s8">Tiếp →</a></div></details></article></div></details><details class=module name=group><summary><small>02</small>AMIS Tiền lương</summary><div class=items><article><details class=item id="s8" name="topic1"><summary><small>01</small>Tổng quan AMIS Tiền lương</summary><div class=sheet><div><h2>Từ công thức đến phiếu lương</h2><p>Bộ phận nhân sự thiết lập công thức và mẫu bảng lương. Nhân viên xem thu nhập của mình, còn lãnh đạo theo dõi chi phí qua báo cáo.</p></div><a href="slide8.jpg" class=photo><img loading=lazy src="slide8.jpg" alt="Tổng quan AMIS Tiền lương"><span>Phóng to ⤢</span></a></div><div class=bar><a href="#s7">← Trước</a><span>Slide 9 / 16</span><a href="#s9">Tiếp →</a></div></details></article><article><details class=item id="s9" name="topic1"><summary><small>02</small>Công thức tính lương</summary><div class=sheet><div><h2>Áp dụng quy tắc của doanh nghiệp</h2><p>Bộ phận nhân sự dùng các hàm quen thuộc như SUM, IF và ROUND để thiết lập cách tính từng khoản thu nhập.</p></div><a href="slide9.jpg" class=photo><img loading=lazy src="slide9.jpg" alt="Công thức tính lương"><span>Phóng to ⤢</span></a></div><div class=bar><a href="#s8">← Trước</a><span>Slide 10 / 16</span><a href="#s10">Tiếp →</a></div></details></article><article><details class=item id="s10" name="topic1"><summary><small>03</small>Mẫu bảng lương</summary><div class=sheet><div><h2>Tái sử dụng mẫu cho các kỳ sau</h2><p>Bộ phận nhân sự thiết lập mẫu theo đơn vị hoặc nhân viên, sau đó dùng lại khi lập bảng lương cho kỳ tiếp theo.</p></div><a href="slide10.jpg" class=photo><img loading=lazy src="slide10.jpg" alt="Mẫu bảng lương"><span>Phóng to ⤢</span></a></div><div class=bar><a href="#s9">← Trước</a><span>Slide 11 / 16</span><a href="#s11">Tiếp →</a></div></details></article><article><details class=item id="s11" name="topic1"><summary><small>04</small>Hình thức tính lương</summary><div class=sheet><div><h2>Chọn cách tính theo vị trí</h2><p>Doanh nghiệp có thể tính lương theo thời gian, sản phẩm, doanh số, KPI hoặc ngạch bậc.</p></div><a href="slide11.jpg" class=photo><img loading=lazy src="slide11.jpg" alt="Hình thức tính lương"><span>Phóng to ⤢</span></a></div><div class=bar><a href="#s10">← Trước</a><span>Slide 12 / 16</span><a href="#s12">Tiếp →</a></div></details></article><article><details class=item id="s12" name="topic1"><summary><small>05</small>Tính lương tự động</summary><div class=sheet><div><h2>Tự động tính các khoản trong kỳ</h2><p>Phần mềm áp dụng công thức đã thiết lập cho bảng lương hằng tháng, bao gồm các khoản thuế thu nhập cá nhân và bảo hiểm.</p></div><a href="slide12.jpg" class=photo><img loading=lazy src="slide12.jpg" alt="Tính lương tự động"><span>Phóng to ⤢</span></a></div><div class=bar><a href="#s11">← Trước</a><span>Slide 13 / 16</span><a href="#s13">Tiếp →</a></div></details></article><article><details class=item id="s13" name="topic1"><summary><small>06</small>Kết nối dữ liệu</summary><div class=sheet><div><h2>Kết nối nhân sự và kế toán</h2><p>AMIS Tiền lương kết nối với các ứng dụng nhân sự, chấm công, kế toán và thuế thu nhập cá nhân để hỗ trợ tính lương và phân bổ chi phí.</p></div><a href="slide13.jpg" class=photo><img loading=lazy src="slide13.jpg" alt="Kết nối dữ liệu"><span>Phóng to ⤢</span></a></div><div class=bar><a href="#s12">← Trước</a><span>Slide 14 / 16</span><a href="#s14">Tiếp →</a></div></details></article><article><details class=item id="s14" name="topic1"><summary><small>07</small>Phiếu lương và thu nhập</summary><div class=sheet><div><h2>Xác nhận lương ngay trên điện thoại</h2><p>Nhân viên xem phiếu lương trên web hoặc điện thoại, xác nhận hoặc gửi thắc mắc và theo dõi thu nhập qua các kỳ.</p></div><a href="slide14.jpg" class=photo><img loading=lazy src="slide14.jpg" alt="Phiếu lương và thu nhập"><span>Phóng to ⤢</span></a></div><div class=bar><a href="#s13">← Trước</a><span>Slide 15 / 16</span><a href="#s15">Tiếp →</a></div></details></article><article><details class=item id="s15" name="topic1"><summary><small>08</small>Báo cáo</summary><div class=sheet><div><h2>Theo dõi chi phí lương</h2><p>Ban lãnh đạo có thể xem báo cáo chi phí lương theo thời gian và cơ cấu thu nhập để đánh giá chính sách đãi ngộ.</p></div><a href="slide15.jpg" class=photo><img loading=lazy src="slide15.jpg" alt="Báo cáo"><span>Phóng to ⤢</span></a></div><div class=bar><a href="#s14">← Trước</a><span>Slide 16 / 16</span><a href="#s0">Tiếp →</a></div></details></article></div></details></div><footer>MISA AMIS · Tài liệu HRM, trang 27–42<a href="#">Về đầu trang ↑</a></footer></main>
-<style>
-.ready .item summary:after{content:'↗';color:#007367}
-.ready .item.seen summary small{font-size:0}
-.ready .item.seen summary small:before{content:'✓';font-size:16px}
-.item.current summary{color:#00685c;background:#def6ef;border-radius:10px;padding-inline:10px}
 #zoom{position:fixed;inset:0;margin:0;padding:0;width:100%;height:100%;max-height:none;max-width:none;color:white;background:radial-gradient(ellipse at top,#103950,#041325 80%);overflow:hidden}
 #zoom[open]{display:grid;grid-template-rows:auto minmax(0,1fr) auto}
 .tools{display:flex;align-items:center;justify-content:space-between;padding:12px 3%;gap:6px}
@@ -78,39 +85,74 @@ body,button,a{font-family:'Be Vietnam Pro',sans-serif}h1{line-height:1.23;font-s
 <div id=stage><img id=big alt=""><button class=side id=back aria-label="Trang trước" title="Trang trước (←)">‹</button><button class=side id=forward aria-label="Trang tiếp theo" title="Trang tiếp theo (→)">›</button></div>
 <div id=caption><b></b><p></p></div><div id=progress></div></dialog>
 <script>
-const $=q=>document.querySelector(q),items=[...document.querySelectorAll('.item')],modal=$('#zoom'),big=$('#big'),stage=$('#stage'),expand=$('#expand');
-let n=0,start;
+const data=[["Từ lịch làm đến bảng công", "Quản lý phân ca và duyệt đơn. Nhân viên kiểm tra giờ làm trước khi bộ phận nhân sự chuyển bảng công sang tính lương."], ["Linh hoạt khi thay đổi lịch", "Quản lý xếp ca cố định hoặc luân phiên. Khi cần đổi ca, nhân viên gửi đề xuất ngay trên điện thoại."], ["Ghi nhận giờ làm tại nhiều địa điểm", "Doanh nghiệp có thể kết nối máy chấm công hoặc cho nhân viên dùng điện thoại để chấm công qua Wi-Fi, GPS hay nhận diện khuôn mặt."], ["Đối chiếu giờ làm mỗi ngày", "Phần mềm lấy dữ liệu từ máy hoặc ứng dụng chấm công và tính công cho từng nhân viên theo quy định của doanh nghiệp."], ["Theo dõi thời gian làm thêm và nghỉ phép", "Bộ phận nhân sự xem chi tiết thời gian nghỉ, đi muộn, về sớm và làm thêm trên bảng công. Quản lý có thể xem báo cáo theo nhân viên."], ["Phê duyệt theo từng cấp", "Doanh nghiệp thiết lập các bước duyệt đơn. Người quản lý có thể xem và xử lý yêu cầu trên điện thoại."], ["Chuyển bảng công sang kỳ lương", "AMIS Chấm công tự động tổng hợp công. Bộ phận nhân sự chuyển kết quả sang AMIS Tiền lương để tính lương theo kỳ."], ["Nhân viên tự kiểm tra ngày công", "Nhân viên xem lịch phân ca và kết quả chấm công hằng ngày. Khi phát hiện sai lệch, họ có thể gửi yêu cầu cập nhật."], ["Từ công thức đến phiếu lương", "Bộ phận nhân sự thiết lập công thức và mẫu bảng lương. Nhân viên xem thu nhập của mình, còn lãnh đạo theo dõi chi phí qua báo cáo."], ["Áp dụng quy tắc của doanh nghiệp", "Bộ phận nhân sự dùng các hàm quen thuộc như SUM, IF và ROUND để thiết lập cách tính từng khoản thu nhập."], ["Tái sử dụng mẫu cho các kỳ sau", "Bộ phận nhân sự thiết lập mẫu theo đơn vị hoặc nhân viên, sau đó dùng lại khi lập bảng lương cho kỳ tiếp theo."], ["Chọn cách tính theo vị trí", "Doanh nghiệp có thể tính lương theo thời gian, sản phẩm, doanh số, KPI hoặc ngạch bậc."], ["Tự động tính các khoản trong kỳ", "Phần mềm áp dụng công thức đã thiết lập cho bảng lương hằng tháng, bao gồm các khoản thuế thu nhập cá nhân và bảo hiểm."], ["Kết nối nhân sự và kế toán", "AMIS Tiền lương kết nối với các ứng dụng nhân sự, chấm công, kế toán và thuế thu nhập cá nhân để hỗ trợ tính lương và phân bổ chi phí."], ["Xác nhận lương ngay trên điện thoại", "Nhân viên xem phiếu lương trên web hoặc điện thoại, xác nhận hoặc gửi thắc mắc và theo dõi thu nhập qua các kỳ."], ["Theo dõi chi phí lương", "Ban lãnh đạo có thể xem báo cáo chi phí lương theo thời gian và cơ cấu thu nhập để đánh giá chính sách đãi ngộ."]];
+const $=q=>document.querySelector(q),scene=$('#scene'),modal=$('#zoom'),big=$('#big'),stage=$('#stage'),expand=$('#expand'),seen=new Set();
+let n=0,start,frame,level=-1;
 const motion=()=>!matchMedia('(prefers-reduced-motion: reduce)').matches;
+function globe(){
+ const canvas=$('#sky'),c=canvas.getContext('2d');canvas.width=canvas.height=960;c.scale(1.6,1.6);c.translate(300,300);
+ const glow=c.createRadialGradient(0,0,0,0,0,300);glow.addColorStop(0,'#11688677');glow.addColorStop(.65,'#13e6f322');glow.addColorStop(1,'#1488ff00');
+ let prev=-100;
+ function draw(t){
+ if(motion())frame=requestAnimationFrame(draw);
+ if(t-prev<28||document.hidden)return;prev=t;
+ c.clearRect(-300,-300,600,600);c.fillStyle=glow;c.fillRect(-300,-300,600,600);
+ for(let j=0;j<32;j++){
+ const a=j*Math.PI/31,r=181*Math.sin(a),y=181*Math.cos(a);
+ for(let k=0;k<64;k++){
+ const b=k*Math.PI/32+t*.00021+.28*Math.sin(a*4),x=r*Math.cos(b),z=r*Math.sin(b)/181;
+ c.globalAlpha=.55+.44*z;c.fillStyle=j<16?'#68ffe9':'#73baff';const s=2.6+1.6*z;c.fillRect(x*.94-y*.34,y*.94+x*.34,s,s)
+ }}
+ c.globalAlpha=1;
+ for(let k=0;k<4;k++){
+ c.save();c.rotate(-.42+k*1.05);let r=248+k*6,h=k===3?r:85+12*k;
+ c.strokeStyle=k===3?'#94ced544':'#92faff85';c.beginPath();c.ellipse(0,0,r,h,0,0,7);c.stroke();
+ let b=t*.00046+k*2;c.shadowColor=c.fillStyle=k%2?'#8fafff':'#78ffe4';c.shadowBlur=20;c.beginPath();c.arc(r*Math.cos(b),h*Math.sin(b),6,0,7);c.fill();c.restore()}
+ }draw(0)
+}
+const icons=['M4 4h6v6H4z M14 4h6v6h-6z M4 14h6v6H4z M14 14h6v6h-6z','M3 5h18v16H3z M3 10h18 M8 3v4 M16 3v4 M8 15l3 3 5-5','M12 22Q-4 6 12 2Q28 6 12 22 M9 10a3 3 0 1 0 6 0a3 3 0 1 0 -6 0','M12 2a10 10 0 1 1 0 20a10 10 0 1 1 0-20 M12 6v6l5 3','M3 12h5l3-9 4 18 3-9h4','M3 4h18v16H3z M7 12l4 4 6-8','M3 8h17l-4-4 M21 16H4l4 4','M4 20V9 M12 20V4 M20 20V12','M2 5h20v14H2z M9 12a3 3 0 1 0 6 0a3 3 0 1 0 -6 0','M5 7h6 M8 4v6 M15 7h5 M5 15l5 5 M5 20l5-5 M15 16h5 M15 19h5'];
+const labels=['Tổng quan','Phân ca & đổi ca','Cách chấm công','Tính công hằng ngày','Nghỉ phép & tăng ca','Duyệt đơn','Chuyển công sang lương','Lịch & bảng công','Tổng quan','Công thức lương','Mẫu bảng lương','Hình thức trả lương','Tính lương tự động','Kết nối dữ liệu','Phiếu lương','Báo cáo'];
+const groups=['Chấm công','Tiền lương'];
+function go(l,source,returning=false){
+ cancelAnimationFrame(frame);level=l;
+ const pos=source?.getBoundingClientRect();
+ scene.replaceChildren();scrollTo(0,0);
+ if(l<0){
+ scene.innerHTML='<div class=hero><div><small>MISA AMIS · QUẢN TRỊ NHÂN SỰ</small><h1>Khám phá<br>giải pháp <span>HRM</span></h1><p>Từ lịch làm việc đến phiếu lương, MISA AMIS giúp doanh nghiệp quản lý ca làm, tính lương và theo dõi chi phí nhân sự.</p><button id=explore>Khám phá　→</button></div><canvas id=sky aria-hidden=true></canvas></div>';
+ $('#explore').onclick=e=>go(0,e.currentTarget);globe()
+ }else{
+ scene.innerHTML='<small>'+(l?'MISA AMIS · 08 TÍNH NĂNG':'MISA AMIS · HRM')+'</small><h2>'+(l?groups[l-1]:'Chọn phân hệ')+'</h2><div class="cluster '+(l?'':'pair')+'"></div><div class=actions><button id=up>← '+(l?'Phân hệ':'Giới thiệu')+'</button>'+(l?'<button id=switch>'+groups[2-l]+' →</button>':'')+'</div>';
+ $('#up').onclick=e=>go(l?0:-1,e.currentTarget);if(l)$('#switch').onclick=e=>go(3-l,e.currentTarget);
+ for(let j=0;j<(l?8:2);j++){
+ let i=(l-1)*8+j,btn=document.createElement('button');
+ btn.className='orb'+(l===2?' pay':'')+(seen.has(i)?' seen':'')+(returning&&i===n?' current':'');
+ btn.style.setProperty('--delay',-j*1.37+'s');
+ btn.innerHTML='<svg aria-hidden=true viewBox="0 0 24 24"><path d="'+icons[l?[0,1,2,3,4,5,6,1,0,9,1,8,5,6,8,7][i]:j?8:3]+'"/></svg>'+(l?labels[i]:groups[j]+'<em>8 tính năng →</em>');
+ btn.onclick=()=>l?openSlide(i,btn):go(j+1,btn);$('.cluster').append(btn)
+ }}
+ scene.focus({preventScroll:true});
+ if(returning){$('.current').focus({preventScroll:true});$('.current').scrollIntoView({block:'center'});return}
+ if(motion()){
+ scene.querySelectorAll('.orb,.hero>div>*,canvas,h2,.actions').forEach((el,j)=>{
+ const r=el.getBoundingClientRect(),orb=el.classList.contains('orb');
+ let x=orb&&pos?pos.left+pos.width/2-r.left-r.width/2:0,y=orb&&pos?pos.top+pos.height/2-r.top-r.height/2:24;
+ el.animate([{transform:'translate('+x+'px,'+y+'px) scale('+(orb?.12:.93)+')',opacity:0},{transform:'none',opacity:1}],{duration:600,delay:j*48,fill:'backwards',easing:'cubic-bezier(.18,.83,.26,1.1)'})
+ })}
+}
+$('#home').onclick=()=>go(-1);
+function openSlide(i,btn){
+ const r=btn.getBoundingClientRect();modal.showModal();show(i);
+ modal.style.transformOrigin=(r.left+r.width/2)+'px '+(r.top+r.height/2)+'px';
+ if(motion())modal.animate([{transform:'scale(.16)',opacity:.1},{transform:'none',opacity:1}],{duration:400,easing:'cubic-bezier(.2,.8,.25,1)'})
+}
 function show(i,dir=0){
- n=(i+items.length)%items.length;
- const item=items[n],img=item.querySelector('img');
- item.classList.add('seen');
- $('#num').textContent=(n+1)+' / '+items.length;
- $('#caption b').textContent=item.querySelector('h2').textContent;
- $('#caption p').textContent=item.querySelector('p').textContent;
- $('#progress').style.width=(n+1)*100/items.length+'%';
- big.alt=img.alt;
- big.onload=()=>{
- if(dir&&motion())big.animate([{transform:'translateX('+dir*50+'px)',opacity:.15},{transform:'none',opacity:1}],{duration:280,easing:'ease-out'});
- };
- big.src=img.src;
- for(const offset of [1,-1])new Image().src=items[(n+offset+items.length)%items.length].querySelector('img').src
+ n=(i+16)%16;seen.add(n);
+ $('#num').textContent=(n+1)+' / 16';$('#caption b').textContent=data[n][0];$('#caption p').textContent=data[n][1];$('#progress').style.width=(n+1)*6.25+'%';
+ big.alt=labels[n];big.onload=()=>{if(dir&&motion())big.animate([{transform:'translateX('+dir*60+'px)',opacity:.1},{transform:'none',opacity:1}],{duration:340,easing:'ease-out'})};
+ big.src='slide'+n+'.jpg';for(let k of [1,15])new Image().src='slide'+((n+k)%16)+'.jpg'
 }
 function step(d){show(n+d,d)}
-$('#explore').onclick=()=>{$('.module').open=true};
-if(modal.showModal){
- document.body.classList.add('ready');
- items.forEach((item,i)=>{
- const row=item.querySelector('summary');
- row.setAttribute('aria-haspopup','dialog');
- row.onclick=e=>{
- e.preventDefault();
- const r=row.getBoundingClientRect();
- modal.showModal();show(i);
- if(motion())modal.animate([{transform:'scale(.29,.1)',opacity:.25},{transform:'scale(1)',opacity:1}],{duration:370,easing:'cubic-bezier(.2,.8,.25,1)'});modal.style.transformOrigin=(r.left+r.width/2)+'px '+(r.top+r.height/2)+'px'
- }
- });
-}
+go(-1);
 $('#back').onclick=()=>step(-1);$('#forward').onclick=()=>step(1);
 expand.hidden=!document.fullscreenEnabled;
 expand.onclick=async()=>{try{if(document.fullscreenElement)await document.exitFullscreen();else await document.documentElement.requestFullscreen()}catch{expand.hidden=true}};
@@ -119,9 +161,7 @@ document.onfullscreenchange=()=>{own=!!document.fullscreenElement;expand.textCon
 $('#closeBtn').onclick=()=>modal.close();
 modal.onclose=()=>{
  if(own&&document.fullscreenElement)document.exitFullscreen().catch(()=>{});
- const item=items[n];document.querySelectorAll('.module').forEach(m=>m.open=m.contains(item));
- items.forEach(x=>x.classList.toggle('current',x===item));
- item.querySelector('summary').focus({preventScroll:true});item.scrollIntoView({block:'center'})
+ go(1+Math.floor(n/8),null,true);
 };
 modal.onkeydown=e=>{if(['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();step(e.key==='ArrowLeft'?-1:1)}};
 stage.ontouchstart=e=>start=e.touches.length===1?e.touches[0]:null;
